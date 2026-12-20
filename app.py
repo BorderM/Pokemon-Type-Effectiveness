@@ -1,15 +1,10 @@
 from flask import Flask, request, jsonify, render_template
 from flask import send_from_directory
-import aiohttp
-import asyncio
 import os
 import sys
 import json
-import ssl
-import certifi
 import logging
 import yaml
-from aiohttp import ClientTimeout
 from asgiref.wsgi import WsgiToAsgi
 from collections import defaultdict
 import traceback
@@ -706,53 +701,6 @@ def get_evolution_conditions(details):
     # dedupe
     return [dict(t) for t in {tuple(x.items()) for x in conds}]
 
-# ─── AIOHTTP FETCH HELPERS ────────────────────────────────────────────
-async def create_aiohttp_session():
-    ctx = ssl.create_default_context(cafile=certifi.where())
-    timeout = ClientTimeout(total=REQUEST_TIMEOUT)
-    return aiohttp.ClientSession(
-        connector=aiohttp.TCPConnector(ssl=ctx),
-        timeout=timeout
-    )
-
-async def fetch(session, url):
-    try:
-        async with session.get(url) as r:
-            return await r.json() if r.status==200 else None
-    except Exception as e:
-        logger.error("Fetch error %s", e)
-        return None
-
-# ─── DYNAMIC CACHE FILLER ─────────────────────────────────────────────
-async def process_pokemon_data(names, processed):
-    session = await create_aiohttp_session()
-    async with session:
-        raw_cache = get_resource_path('pokemon_cache.json')
-        master     = json.load(open(raw_cache))
-        to_fetch   = {p['name']:p['url'] for p in master['results'] if p['name'] in names}
-        for name, url in to_fetch.items():
-            v = await fetch(session,url)
-            if not v: continue
-            # stats
-            stats = {s['stat']['name'].replace('-','_'):s['base_stat'] for s in v['stats']}
-            stats['total'] = sum(stats.values())
-            # types
-            type_urls = [t['type']['url'] for t in v['types']]
-            type_data = [d for d in (await asyncio.gather(*[fetch(session,u) for u in type_urls])) if d]
-            eff = calculate_type_effectiveness(type_data)
-            processed.append({
-                'name':         name,
-                'display_name': name.replace('-',' ').title(),
-                'form':         v['name'],
-                'id':           v['id'],
-                'species':      name.split('-',1)[0],
-                'form_name':    (v['name'].split('-',1)[1] if '-' in v['name'] else ''),
-                'sprite_url':   f"/static/sprites/{name}.png",
-                'types':        [t['type']['name'] for t in v['types']],
-                'effectiveness':eff,
-                'stats':        stats
-            })
-
 # ─── ROUTES ───────────────────────────────────────────────────────────
 @app.route('/')
 def index():
@@ -794,25 +742,17 @@ def page_natures():
 
 @app.route('/evolutions')
 def evolution():
-    # load processed cache
-    proc_path = PCACHE
-    try:
-        with open(proc_path, 'r', encoding='utf-8') as f:
-            processed = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        processed = []
-
     return render_template(
         'pokemonevolutions.html',
         collapse_map=json.dumps(FORM_COLLAPSE_MAP),
         forms_by_base_json=json.dumps(FORMS_BY_BASE),
-        processed_cache_json=json.dumps(processed),
+        processed_cache_json=json.dumps(PROCESSED),
         evolutions_json=json.dumps(EVOLUTIONS)
     )
 
 @app.route('/api/pokemon/info')
 @app.route('/api/pokemon/stats')
-async def api_info():
+def api_info():
     raw = request.args.get('name','').lower().strip()
     context = request.args.get('context')
     if context not in {'types', 'stats'}:

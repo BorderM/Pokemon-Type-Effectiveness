@@ -166,10 +166,8 @@ def build_context(forms: list[dict], signature_fn, context: str) -> dict[str, di
     return out
 
 
-def main() -> None:
-    with open(PROCESSED_PATH, encoding="utf-8") as f:
-        processed = json.load(f)
-
+def build_references(processed: list[dict]) -> tuple[dict, dict, dict]:
+    """Build all reference payloads without writing any files."""
     type_ctx = build_context(processed, type_signature, "type")
     stats_ctx = build_context(processed, stat_signature, "stats")
 
@@ -195,13 +193,6 @@ def main() -> None:
             **stats_ctx[key],
         }
 
-    # Full reference.
-    os.makedirs(os.path.dirname(DATA_OUT), exist_ok=True)
-    os.makedirs(os.path.dirname(STATIC_OUT), exist_ok=True)
-    for path in (DATA_OUT, STATIC_OUT):
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(reference, f, indent=2, ensure_ascii=False)
-
     # Compatibility maps for existing JS. These include the old fields plus new
     # context-aware fields so templates can be patched incrementally.
     type_map = {}
@@ -224,10 +215,18 @@ def main() -> None:
             **meta,
         }
 
-    with open(TYPE_MAP_OUT, "w", encoding="utf-8") as f:
-        json.dump(type_map, f, indent=2, ensure_ascii=False)
-    with open(STATS_MAP_OUT, "w", encoding="utf-8") as f:
-        json.dump(stats_map, f, indent=2, ensure_ascii=False)
+    return reference, type_map, stats_map
+
+
+def main() -> None:
+    with open(PROCESSED_PATH, encoding="utf-8") as f:
+        processed = json.load(f)
+    reference, type_map, stats_map = build_references(processed)
+    for path, payload in ((DATA_OUT, reference), (STATIC_OUT, reference),
+                          (TYPE_MAP_OUT, type_map), (STATS_MAP_OUT, stats_map)):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, indent=2, ensure_ascii=False)
 
     print(f"Wrote {len(reference)} form reference rows")
     print(f"- {DATA_OUT}")
