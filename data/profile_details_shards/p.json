@@ -1,8 +1,4 @@
 {
-  "schema_version": "1.1-sharded-profile-details",
-  "generated_at": "2026-06-25T20:31:59Z",
-  "source": "PokéAPI REST summarized for offline runtime use",
-  "shard": "p",
   "profiles": {
     "pachirisu": {
       "source": "pokeapi-local-cache-build",
@@ -382201,6 +382197,5910 @@
       "move_generations": [
         "Generation VIII",
         "Generation VII"
+      ]
+    },
+    "pyroar-male": {
+      "source": "pokeapi-local-cache-build",
+      "source_key": "pyroar-male",
+      "abilities": [
+        {
+          "name": "Rivalry",
+          "key": "rivalry",
+          "is_hidden": false,
+          "slot": 1,
+          "effect": "Increases damage inflicted to 1.25× against Pokémon of the same gender, but decreases damage to 0.75× against the opposite gender.",
+          "flavor_text": "The Pokémon’s competitive spirit makes it deal more damage to Pokémon of the same gender, but less damage to Pokémon of the opposite gender."
+        },
+        {
+          "name": "Unnerve",
+          "key": "unnerve",
+          "is_hidden": false,
+          "slot": 2,
+          "effect": "Prevents opposing Pokémon from eating held Berries.",
+          "flavor_text": "Unnerves opposing Pokémon and makes them unable to eat Berries."
+        },
+        {
+          "name": "Moxie",
+          "key": "moxie",
+          "is_hidden": true,
+          "slot": 3,
+          "effect": "Raises Attack one stage upon KOing a Pokémon.",
+          "flavor_text": "When the Pokémon knocks out a target, it shows moxie, which boosts its Attack stat."
+        }
+      ],
+      "moves_by_generation": {
+        "Generation VI": [
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Leer",
+            "key": "leer",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Tackle",
+            "key": "tackle",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Ember",
+            "key": "ember",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 5
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 8
+          },
+          {
+            "name": "Headbutt",
+            "key": "headbutt",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 11
+          },
+          {
+            "name": "Noble Roar",
+            "key": "noble-roar",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 15
+          },
+          {
+            "name": "Take Down",
+            "key": "take-down",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 20
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 23
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Echoed Voice",
+            "key": "echoed-voice",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 33
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 38
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 42
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 48
+          },
+          {
+            "name": "Incinerate",
+            "key": "incinerate",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 51
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 57
+          },
+          {
+            "name": "Attract",
+            "key": "attract",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bulldoze",
+            "key": "bulldoze",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Confide",
+            "key": "confide",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dig",
+            "key": "dig",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Team",
+            "key": "double-team",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Echoed Voice",
+            "key": "echoed-voice",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Blast",
+            "key": "fire-blast",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flame Charge",
+            "key": "flame-charge",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Frustration",
+            "key": "frustration",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hidden Power",
+            "key": "hidden-power",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Incinerate",
+            "key": "incinerate",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Payback",
+            "key": "payback",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Retaliate",
+            "key": "retaliate",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Return",
+            "key": "return",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rock Smash",
+            "key": "rock-smash",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Secret Power",
+            "key": "secret-power",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Snarl",
+            "key": "snarl",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Solar Beam",
+            "key": "solar-beam",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Strength",
+            "key": "strength",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sunny Day",
+            "key": "sunny-day",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swagger",
+            "key": "swagger",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Thief",
+            "key": "thief",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Toxic",
+            "key": "toxic",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Wild Charge",
+            "key": "wild-charge",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bounce",
+            "key": "bounce",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Heat Wave",
+            "key": "heat-wave",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Helping Hand",
+            "key": "helping-hand",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Iron Tail",
+            "key": "iron-tail",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Snatch",
+            "key": "snatch",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          }
+        ],
+        "Generation VII": [
+          {
+            "name": "Ember",
+            "key": "ember",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Leer",
+            "key": "leer",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Tackle",
+            "key": "tackle",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Ember",
+            "key": "ember",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 5
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 8
+          },
+          {
+            "name": "Headbutt",
+            "key": "headbutt",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 11
+          },
+          {
+            "name": "Noble Roar",
+            "key": "noble-roar",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 15
+          },
+          {
+            "name": "Take Down",
+            "key": "take-down",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 20
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 23
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Echoed Voice",
+            "key": "echoed-voice",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 33
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 38
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 42
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 48
+          },
+          {
+            "name": "Incinerate",
+            "key": "incinerate",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 51
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 57
+          },
+          {
+            "name": "Attract",
+            "key": "attract",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bulldoze",
+            "key": "bulldoze",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Confide",
+            "key": "confide",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Team",
+            "key": "double-team",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Echoed Voice",
+            "key": "echoed-voice",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Blast",
+            "key": "fire-blast",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flame Charge",
+            "key": "flame-charge",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Frustration",
+            "key": "frustration",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hidden Power",
+            "key": "hidden-power",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Payback",
+            "key": "payback",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Return",
+            "key": "return",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Snarl",
+            "key": "snarl",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Solar Beam",
+            "key": "solar-beam",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sunny Day",
+            "key": "sunny-day",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swagger",
+            "key": "swagger",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Thief",
+            "key": "thief",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Toxic",
+            "key": "toxic",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Wild Charge",
+            "key": "wild-charge",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bounce",
+            "key": "bounce",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Heat Wave",
+            "key": "heat-wave",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Helping Hand",
+            "key": "helping-hand",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Iron Tail",
+            "key": "iron-tail",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Snatch",
+            "key": "snatch",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          }
+        ],
+        "Generation IX": [
+          {
+            "name": "Ember",
+            "key": "ember",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Leer",
+            "key": "leer",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Tackle",
+            "key": "tackle",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Headbutt",
+            "key": "headbutt",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 11
+          },
+          {
+            "name": "Noble Roar",
+            "key": "noble-roar",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 15
+          },
+          {
+            "name": "Take Down",
+            "key": "take-down",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 20
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 23
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Echoed Voice",
+            "key": "echoed-voice",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 33
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 38
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 42
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 48
+          },
+          {
+            "name": "Incinerate",
+            "key": "incinerate",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 51
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 57
+          },
+          {
+            "name": "Acrobatics",
+            "key": "acrobatics",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Body Slam",
+            "key": "body-slam",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bulldoze",
+            "key": "bulldoze",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Burning Jealousy",
+            "key": "burning-jealousy",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dig",
+            "key": "dig",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Edge",
+            "key": "double-edge",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Blast",
+            "key": "fire-blast",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Spin",
+            "key": "fire-spin",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flame Charge",
+            "key": "flame-charge",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flare Blitz",
+            "key": "flare-blitz",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Heat Wave",
+            "key": "heat-wave",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Helping Hand",
+            "key": "helping-hand",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Mud Slap",
+            "key": "mud-slap",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psychic Fangs",
+            "key": "psychic-fangs",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Snarl",
+            "key": "snarl",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Solar Beam",
+            "key": "solar-beam",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sunny Day",
+            "key": "sunny-day",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swift",
+            "key": "swift",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Take Down",
+            "key": "take-down",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Temper Flare",
+            "key": "temper-flare",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Tera Blast",
+            "key": "tera-blast",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Thief",
+            "key": "thief",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Thunder Fang",
+            "key": "thunder-fang",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trailblaze",
+            "key": "trailblaze",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Wild Charge",
+            "key": "wild-charge",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "scarlet-violet",
+            "version_group_display": "Scarlet Violet",
+            "version_groups": [
+              "scarlet-violet"
+            ],
+            "version_group_displays": [
+              "Scarlet Violet"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          }
+        ],
+        "Other": [
+          {
+            "name": "Ember",
+            "key": "ember",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Leer",
+            "key": "leer",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Tackle",
+            "key": "tackle",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 6
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 8
+          },
+          {
+            "name": "Headbutt",
+            "key": "headbutt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 11
+          },
+          {
+            "name": "Snarl",
+            "key": "snarl",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 16
+          },
+          {
+            "name": "Take Down",
+            "key": "take-down",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 20
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 23
+          },
+          {
+            "name": "Earth Power",
+            "key": "earth-power",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 32
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 36
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 42
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "reminder",
+            "learn_method_display": "Reminder",
+            "level": 0
+          },
+          {
+            "name": "Body Slam",
+            "key": "body-slam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dig",
+            "key": "dig",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Edge",
+            "key": "double-edge",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Earth Power",
+            "key": "earth-power",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Blast",
+            "key": "fire-blast",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Spin",
+            "key": "fire-spin",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flame Charge",
+            "key": "flame-charge",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flare Blitz",
+            "key": "flare-blitz",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Headbutt",
+            "key": "headbutt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Heat Wave",
+            "key": "heat-wave",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psychic Fangs",
+            "key": "psychic-fangs",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Solar Beam",
+            "key": "solar-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swift",
+            "key": "swift",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Thunder Fang",
+            "key": "thunder-fang",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trailblaze",
+            "key": "trailblaze",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Wild Charge",
+            "key": "wild-charge",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Acrobatics",
+            "key": "acrobatics",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Body Slam",
+            "key": "body-slam",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Bulldoze",
+            "key": "bulldoze",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Burning Jealousy",
+            "key": "burning-jealousy",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Dig",
+            "key": "dig",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Double Edge",
+            "key": "double-edge",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Entrainment",
+            "key": "entrainment",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Fire Blast",
+            "key": "fire-blast",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Fire Spin",
+            "key": "fire-spin",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Flame Charge",
+            "key": "flame-charge",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Flare Blitz",
+            "key": "flare-blitz",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Heat Wave",
+            "key": "heat-wave",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Helping Hand",
+            "key": "helping-hand",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Iron Tail",
+            "key": "iron-tail",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Mud Slap",
+            "key": "mud-slap",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Noble Roar",
+            "key": "noble-roar",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Payback",
+            "key": "payback",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Psychic Fangs",
+            "key": "psychic-fangs",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Scorching Sands",
+            "key": "scorching-sands",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Snarl",
+            "key": "snarl",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Solar Beam",
+            "key": "solar-beam",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Sunny Day",
+            "key": "sunny-day",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Temper Flare",
+            "key": "temper-flare",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Thief",
+            "key": "thief",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Thunder Fang",
+            "key": "thunder-fang",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Trailblaze",
+            "key": "trailblaze",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Wild Charge",
+            "key": "wild-charge",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Yawn",
+            "key": "yawn",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          }
+        ]
+      },
+      "move_generations": [
+        "Generation IX",
+        "Generation VII",
+        "Generation VI",
+        "Other"
+      ]
+    },
+    "pyroar-mega": {
+      "source": "pokeapi-local-cache-build",
+      "source_key": "pyroar-mega",
+      "abilities": [
+        {
+          "name": "Fire Mane",
+          "key": "fire-mane",
+          "is_hidden": false,
+          "slot": 1,
+          "effect": "Boosts the power of the Pokémon's Fire-type moves by 50%.",
+          "flavor_text": "Boosts the power of the Pokémon's Fire-type moves by 50%."
+        }
+      ],
+      "moves_by_generation": {
+        "Other": [
+          {
+            "name": "Ember",
+            "key": "ember",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Leer",
+            "key": "leer",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Tackle",
+            "key": "tackle",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 6
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 8
+          },
+          {
+            "name": "Headbutt",
+            "key": "headbutt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 11
+          },
+          {
+            "name": "Snarl",
+            "key": "snarl",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 16
+          },
+          {
+            "name": "Take Down",
+            "key": "take-down",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 20
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 23
+          },
+          {
+            "name": "Earth Power",
+            "key": "earth-power",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 32
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 36
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 42
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "reminder",
+            "learn_method_display": "Reminder",
+            "level": 0
+          },
+          {
+            "name": "Body Slam",
+            "key": "body-slam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dig",
+            "key": "dig",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Edge",
+            "key": "double-edge",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Earth Power",
+            "key": "earth-power",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Blast",
+            "key": "fire-blast",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Fire Spin",
+            "key": "fire-spin",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flame Charge",
+            "key": "flame-charge",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flare Blitz",
+            "key": "flare-blitz",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Headbutt",
+            "key": "headbutt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Heat Wave",
+            "key": "heat-wave",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psychic Fangs",
+            "key": "psychic-fangs",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Solar Beam",
+            "key": "solar-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swift",
+            "key": "swift",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Thunder Fang",
+            "key": "thunder-fang",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trailblaze",
+            "key": "trailblaze",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Wild Charge",
+            "key": "wild-charge",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Work Up",
+            "key": "work-up",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Acrobatics",
+            "key": "acrobatics",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Body Slam",
+            "key": "body-slam",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Bulldoze",
+            "key": "bulldoze",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Burning Jealousy",
+            "key": "burning-jealousy",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Crunch",
+            "key": "crunch",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Dig",
+            "key": "dig",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Double Edge",
+            "key": "double-edge",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Endeavor",
+            "key": "endeavor",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Entrainment",
+            "key": "entrainment",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Fire Blast",
+            "key": "fire-blast",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Fire Fang",
+            "key": "fire-fang",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Fire Spin",
+            "key": "fire-spin",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Flame Charge",
+            "key": "flame-charge",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Flamethrower",
+            "key": "flamethrower",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Flare Blitz",
+            "key": "flare-blitz",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Heat Wave",
+            "key": "heat-wave",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Helping Hand",
+            "key": "helping-hand",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Hyper Voice",
+            "key": "hyper-voice",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Iron Tail",
+            "key": "iron-tail",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Mud Slap",
+            "key": "mud-slap",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Noble Roar",
+            "key": "noble-roar",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Overheat",
+            "key": "overheat",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Payback",
+            "key": "payback",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Psychic Fangs",
+            "key": "psychic-fangs",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Roar",
+            "key": "roar",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Scorching Sands",
+            "key": "scorching-sands",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Snarl",
+            "key": "snarl",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Solar Beam",
+            "key": "solar-beam",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Sunny Day",
+            "key": "sunny-day",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Temper Flare",
+            "key": "temper-flare",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Thief",
+            "key": "thief",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Thunder Fang",
+            "key": "thunder-fang",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Trailblaze",
+            "key": "trailblaze",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Wild Charge",
+            "key": "wild-charge",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          },
+          {
+            "name": "Yawn",
+            "key": "yawn",
+            "version_group": "champions",
+            "version_group_display": "Champions",
+            "version_groups": [
+              "champions"
+            ],
+            "version_group_displays": [
+              "Champions"
+            ],
+            "learn_method": "train",
+            "learn_method_display": "Train",
+            "level": 0
+          }
+        ]
+      },
+      "move_generations": [
+        "Other"
       ]
     }
   }

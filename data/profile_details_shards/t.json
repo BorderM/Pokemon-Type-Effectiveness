@@ -1,8 +1,4 @@
 {
-  "schema_version": "1.1-sharded-profile-details",
-  "generated_at": "2026-06-25T20:31:59Z",
-  "source": "PokéAPI REST summarized for offline runtime use",
-  "shard": "t",
   "profiles": {
     "tadbulb": {
       "source": "pokeapi-local-cache-build",
@@ -297173,6 +297169,1959 @@
         "Generation VIII",
         "Generation VII",
         "Generation VI"
+      ]
+    },
+    "tatsugiri-curly-mega": {
+      "source": "pokeapi-local-cache-build",
+      "source_key": "tatsugiri-curly-mega",
+      "abilities": [
+        {
+          "name": "Special Order",
+          "key": "special-order",
+          "is_hidden": false,
+          "slot": 1,
+          "effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+          "flavor_text": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage."
+        }
+      ],
+      "moves_by_generation": {
+        "Other": [
+          {
+            "name": "Splash",
+            "key": "splash",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Gun",
+            "key": "water-gun",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "key": "harden",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 6
+          },
+          {
+            "name": "Razor Wind",
+            "key": "razor-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 12
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 17
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 21
+          },
+          {
+            "name": "Mud Shot",
+            "key": "mud-shot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 25
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Mimic",
+            "key": "mimic",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 34
+          },
+          {
+            "name": "Muddy Water",
+            "key": "muddy-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 39
+          },
+          {
+            "name": "Nasty Plot",
+            "key": "nasty-plot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 43
+          },
+          {
+            "name": "Dragon Rush",
+            "key": "dragon-rush",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 47
+          },
+          {
+            "name": "Dragon Pulse",
+            "key": "dragon-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 52
+          },
+          {
+            "name": "Ancient Power",
+            "key": "ancient-power",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Calm Mind",
+            "key": "calm-mind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Chilling Water",
+            "key": "chilling-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Draco Meteor",
+            "key": "draco-meteor",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dragon Pulse",
+            "key": "dragon-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flip Turn",
+            "key": "flip-turn",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Ice Beam",
+            "key": "ice-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Icy Wind",
+            "key": "icy-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Mimic",
+            "key": "mimic",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Mud Shot",
+            "key": "mud-shot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Muddy Water",
+            "key": "muddy-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Nasty Plot",
+            "key": "nasty-plot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Outrage",
+            "key": "outrage",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Razor Wind",
+            "key": "razor-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Scald",
+            "key": "scald",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Surf",
+            "key": "surf",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Triple Axel",
+            "key": "triple-axel",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Waterfall",
+            "key": "waterfall",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          }
+        ]
+      },
+      "move_generations": [
+        "Other"
+      ]
+    },
+    "tatsugiri-droopy-mega": {
+      "source": "pokeapi-local-cache-build",
+      "source_key": "tatsugiri-droopy-mega",
+      "abilities": [
+        {
+          "name": "Special Order",
+          "key": "special-order",
+          "is_hidden": false,
+          "slot": 1,
+          "effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+          "flavor_text": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage."
+        }
+      ],
+      "moves_by_generation": {
+        "Other": [
+          {
+            "name": "Splash",
+            "key": "splash",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Gun",
+            "key": "water-gun",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "key": "harden",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 6
+          },
+          {
+            "name": "Razor Wind",
+            "key": "razor-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 12
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 17
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 21
+          },
+          {
+            "name": "Mud Shot",
+            "key": "mud-shot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 25
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Mimic",
+            "key": "mimic",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 34
+          },
+          {
+            "name": "Muddy Water",
+            "key": "muddy-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 39
+          },
+          {
+            "name": "Nasty Plot",
+            "key": "nasty-plot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 43
+          },
+          {
+            "name": "Dragon Rush",
+            "key": "dragon-rush",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 47
+          },
+          {
+            "name": "Dragon Pulse",
+            "key": "dragon-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 52
+          },
+          {
+            "name": "Ancient Power",
+            "key": "ancient-power",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Calm Mind",
+            "key": "calm-mind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Chilling Water",
+            "key": "chilling-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Draco Meteor",
+            "key": "draco-meteor",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dragon Pulse",
+            "key": "dragon-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flip Turn",
+            "key": "flip-turn",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Ice Beam",
+            "key": "ice-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Icy Wind",
+            "key": "icy-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Mimic",
+            "key": "mimic",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Mud Shot",
+            "key": "mud-shot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Muddy Water",
+            "key": "muddy-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Nasty Plot",
+            "key": "nasty-plot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Outrage",
+            "key": "outrage",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Razor Wind",
+            "key": "razor-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Scald",
+            "key": "scald",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Surf",
+            "key": "surf",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Triple Axel",
+            "key": "triple-axel",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Waterfall",
+            "key": "waterfall",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          }
+        ]
+      },
+      "move_generations": [
+        "Other"
+      ]
+    },
+    "tatsugiri-stretchy-mega": {
+      "source": "pokeapi-local-cache-build",
+      "source_key": "tatsugiri-stretchy-mega",
+      "abilities": [
+        {
+          "name": "Special Order",
+          "key": "special-order",
+          "is_hidden": false,
+          "slot": 1,
+          "effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+          "flavor_text": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage."
+        }
+      ],
+      "moves_by_generation": {
+        "Other": [
+          {
+            "name": "Splash",
+            "key": "splash",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Gun",
+            "key": "water-gun",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Harden",
+            "key": "harden",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 6
+          },
+          {
+            "name": "Razor Wind",
+            "key": "razor-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 12
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 17
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 21
+          },
+          {
+            "name": "Mud Shot",
+            "key": "mud-shot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 25
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Mimic",
+            "key": "mimic",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 34
+          },
+          {
+            "name": "Muddy Water",
+            "key": "muddy-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 39
+          },
+          {
+            "name": "Nasty Plot",
+            "key": "nasty-plot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 43
+          },
+          {
+            "name": "Dragon Rush",
+            "key": "dragon-rush",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 47
+          },
+          {
+            "name": "Dragon Pulse",
+            "key": "dragon-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 52
+          },
+          {
+            "name": "Ancient Power",
+            "key": "ancient-power",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Calm Mind",
+            "key": "calm-mind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Chilling Water",
+            "key": "chilling-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Draco Meteor",
+            "key": "draco-meteor",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dragon Pulse",
+            "key": "dragon-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flip Turn",
+            "key": "flip-turn",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Ice Beam",
+            "key": "ice-beam",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Icy Wind",
+            "key": "icy-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Mimic",
+            "key": "mimic",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Mud Shot",
+            "key": "mud-shot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Muddy Water",
+            "key": "muddy-water",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Nasty Plot",
+            "key": "nasty-plot",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Outrage",
+            "key": "outrage",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Razor Wind",
+            "key": "razor-wind",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Scald",
+            "key": "scald",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Surf",
+            "key": "surf",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Triple Axel",
+            "key": "triple-axel",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Waterfall",
+            "key": "waterfall",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "legends-za",
+            "version_group_display": "Legends Za",
+            "version_groups": [
+              "legends-za"
+            ],
+            "version_group_displays": [
+              "Legends Za"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          }
+        ]
+      },
+      "move_generations": [
+        "Other"
       ]
     }
   }

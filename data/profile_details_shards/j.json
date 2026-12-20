@@ -1,8 +1,4 @@
 {
-  "schema_version": "1.1-sharded-profile-details",
-  "generated_at": "2026-06-25T20:31:59Z",
-  "source": "PokéAPI REST summarized for offline runtime use",
-  "shard": "j",
   "profiles": {
     "jangmo-o": {
       "source": "pokeapi-local-cache-build",
@@ -61090,6 +61086,4060 @@
         "Generation II",
         "Generation I",
         "Other"
+      ]
+    },
+    "jellicent-male": {
+      "source": "pokeapi-local-cache-build",
+      "source_key": "jellicent-male",
+      "abilities": [
+        {
+          "name": "Water Absorb",
+          "key": "water-absorb",
+          "is_hidden": false,
+          "slot": 1,
+          "effect": "Absorbs Water moves, healing for 1/4 max HP.",
+          "flavor_text": "If hit by a Water-type move, the Pokémon has its HP restored instead of taking damage."
+        },
+        {
+          "name": "Cursed Body",
+          "key": "cursed-body",
+          "is_hidden": false,
+          "slot": 2,
+          "effect": "Has a 30% chance of Disabling any move that hits the Pokémon.",
+          "flavor_text": "May disable a move that has dealt damage to the Pokémon."
+        },
+        {
+          "name": "Damp",
+          "key": "damp",
+          "is_hidden": true,
+          "slot": 3,
+          "effect": "Prevents Self-Destruct, Explosion, and Aftermath from working while the Pokémon is in battle.",
+          "flavor_text": "The Pokémon dampens its surroundings, preventing all Pokémon from using explosive moves such as Self-Destruct."
+        }
+      ],
+      "moves_by_generation": {
+        "Generation V": [
+          {
+            "name": "Absorb",
+            "key": "absorb",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Bubble",
+            "key": "bubble",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Night Shade",
+            "key": "night-shade",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Sport",
+            "key": "water-sport",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Absorb",
+            "key": "absorb",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 5
+          },
+          {
+            "name": "Night Shade",
+            "key": "night-shade",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 9
+          },
+          {
+            "name": "Bubble Beam",
+            "key": "bubble-beam",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 13
+          },
+          {
+            "name": "Recover",
+            "key": "recover",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 17
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 22
+          },
+          {
+            "name": "Ominous Wind",
+            "key": "ominous-wind",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 27
+          },
+          {
+            "name": "Brine",
+            "key": "brine",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 32
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 37
+          },
+          {
+            "name": "Hex",
+            "key": "hex",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 45
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 53
+          },
+          {
+            "name": "Wring Out",
+            "key": "wring-out",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 61
+          },
+          {
+            "name": "Water Spout",
+            "key": "water-spout",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 69
+          },
+          {
+            "name": "Attract",
+            "key": "attract",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Blizzard",
+            "key": "blizzard",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dive",
+            "key": "dive",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Team",
+            "key": "double-team",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dream Eater",
+            "key": "dream-eater",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Energy Ball",
+            "key": "energy-ball",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flash",
+            "key": "flash",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Frustration",
+            "key": "frustration",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hail",
+            "key": "hail",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hidden Power",
+            "key": "hidden-power",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Ice Beam",
+            "key": "ice-beam",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psych Up",
+            "key": "psych-up",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psychic",
+            "key": "psychic",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Return",
+            "key": "return",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Safeguard",
+            "key": "safeguard",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Scald",
+            "key": "scald",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Shadow Ball",
+            "key": "shadow-ball",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Bomb",
+            "key": "sludge-bomb",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Wave",
+            "key": "sludge-wave",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Surf",
+            "key": "surf",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swagger",
+            "key": "swagger",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Toxic",
+            "key": "toxic",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trick Room",
+            "key": "trick-room",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Waterfall",
+            "key": "waterfall",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "black-white",
+            "version_group_display": "Black White",
+            "version_groups": [
+              "black-white",
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black White",
+              "Black 2 White 2"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bind",
+            "key": "bind",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Giga Drain",
+            "key": "giga-drain",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Icy Wind",
+            "key": "icy-wind",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Magic Coat",
+            "key": "magic-coat",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Pain Split",
+            "key": "pain-split",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Spite",
+            "key": "spite",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Trick",
+            "key": "trick",
+            "version_group": "black-2-white-2",
+            "version_group_display": "Black 2 White 2",
+            "version_groups": [
+              "black-2-white-2"
+            ],
+            "version_group_displays": [
+              "Black 2 White 2"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          }
+        ],
+        "Generation VI": [
+          {
+            "name": "Absorb",
+            "key": "absorb",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Bubble",
+            "key": "bubble",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Night Shade",
+            "key": "night-shade",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Sport",
+            "key": "water-sport",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Spout",
+            "key": "water-spout",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Wring Out",
+            "key": "wring-out",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Absorb",
+            "key": "absorb",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 5
+          },
+          {
+            "name": "Night Shade",
+            "key": "night-shade",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 9
+          },
+          {
+            "name": "Bubble Beam",
+            "key": "bubble-beam",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 13
+          },
+          {
+            "name": "Recover",
+            "key": "recover",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 17
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 22
+          },
+          {
+            "name": "Ominous Wind",
+            "key": "ominous-wind",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 27
+          },
+          {
+            "name": "Brine",
+            "key": "brine",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 32
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 37
+          },
+          {
+            "name": "Hex",
+            "key": "hex",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 45
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 53
+          },
+          {
+            "name": "Wring Out",
+            "key": "wring-out",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 61
+          },
+          {
+            "name": "Water Spout",
+            "key": "water-spout",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 69
+          },
+          {
+            "name": "Attract",
+            "key": "attract",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Blizzard",
+            "key": "blizzard",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Confide",
+            "key": "confide",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dazzling Gleam",
+            "key": "dazzling-gleam",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dive",
+            "key": "dive",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Team",
+            "key": "double-team",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dream Eater",
+            "key": "dream-eater",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Energy Ball",
+            "key": "energy-ball",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Flash",
+            "key": "flash",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Frustration",
+            "key": "frustration",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hail",
+            "key": "hail",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hidden Power",
+            "key": "hidden-power",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Ice Beam",
+            "key": "ice-beam",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psych Up",
+            "key": "psych-up",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psychic",
+            "key": "psychic",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Return",
+            "key": "return",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Safeguard",
+            "key": "safeguard",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Scald",
+            "key": "scald",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Secret Power",
+            "key": "secret-power",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Shadow Ball",
+            "key": "shadow-ball",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Bomb",
+            "key": "sludge-bomb",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Wave",
+            "key": "sludge-wave",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Surf",
+            "key": "surf",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swagger",
+            "key": "swagger",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Toxic",
+            "key": "toxic",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trick Room",
+            "key": "trick-room",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Waterfall",
+            "key": "waterfall",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "x-y",
+            "version_group_display": "X Y",
+            "version_groups": [
+              "x-y",
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "X Y",
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bind",
+            "key": "bind",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Giga Drain",
+            "key": "giga-drain",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Icy Wind",
+            "key": "icy-wind",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Magic Coat",
+            "key": "magic-coat",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Pain Split",
+            "key": "pain-split",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Shock Wave",
+            "key": "shock-wave",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Spite",
+            "key": "spite",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Trick",
+            "key": "trick",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "omega-ruby-alpha-sapphire",
+            "version_group_display": "Omega Ruby Alpha Sapphire",
+            "version_groups": [
+              "omega-ruby-alpha-sapphire"
+            ],
+            "version_group_displays": [
+              "Omega Ruby Alpha Sapphire"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          }
+        ],
+        "Generation VII": [
+          {
+            "name": "Absorb",
+            "key": "absorb",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Bubble",
+            "key": "bubble",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Night Shade",
+            "key": "night-shade",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Sport",
+            "key": "water-sport",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Spout",
+            "key": "water-spout",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Wring Out",
+            "key": "wring-out",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Absorb",
+            "key": "absorb",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 5
+          },
+          {
+            "name": "Night Shade",
+            "key": "night-shade",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 9
+          },
+          {
+            "name": "Bubble Beam",
+            "key": "bubble-beam",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 13
+          },
+          {
+            "name": "Recover",
+            "key": "recover",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 17
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 22
+          },
+          {
+            "name": "Ominous Wind",
+            "key": "ominous-wind",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 27
+          },
+          {
+            "name": "Brine",
+            "key": "brine",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 32
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 37
+          },
+          {
+            "name": "Hex",
+            "key": "hex",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 45
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 53
+          },
+          {
+            "name": "Wring Out",
+            "key": "wring-out",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 61
+          },
+          {
+            "name": "Water Spout",
+            "key": "water-spout",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 69
+          },
+          {
+            "name": "Attract",
+            "key": "attract",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Blizzard",
+            "key": "blizzard",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Confide",
+            "key": "confide",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dazzling Gleam",
+            "key": "dazzling-gleam",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Double Team",
+            "key": "double-team",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dream Eater",
+            "key": "dream-eater",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Energy Ball",
+            "key": "energy-ball",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Frustration",
+            "key": "frustration",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hail",
+            "key": "hail",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hidden Power",
+            "key": "hidden-power",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Ice Beam",
+            "key": "ice-beam",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psych Up",
+            "key": "psych-up",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psychic",
+            "key": "psychic",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Return",
+            "key": "return",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Safeguard",
+            "key": "safeguard",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Scald",
+            "key": "scald",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Shadow Ball",
+            "key": "shadow-ball",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Bomb",
+            "key": "sludge-bomb",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Wave",
+            "key": "sludge-wave",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Surf",
+            "key": "surf",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Swagger",
+            "key": "swagger",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Toxic",
+            "key": "toxic",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trick Room",
+            "key": "trick-room",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Waterfall",
+            "key": "waterfall",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "sun-moon",
+            "version_group_display": "Sun Moon",
+            "version_groups": [
+              "sun-moon",
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Sun Moon",
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Bind",
+            "key": "bind",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Giga Drain",
+            "key": "giga-drain",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Icy Wind",
+            "key": "icy-wind",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Magic Coat",
+            "key": "magic-coat",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Pain Split",
+            "key": "pain-split",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Shock Wave",
+            "key": "shock-wave",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Spite",
+            "key": "spite",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Trick",
+            "key": "trick",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "ultra-sun-ultra-moon",
+            "version_group_display": "Ultra Sun Ultra Moon",
+            "version_groups": [
+              "ultra-sun-ultra-moon"
+            ],
+            "version_group_displays": [
+              "Ultra Sun Ultra Moon"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          }
+        ],
+        "Generation VIII": [
+          {
+            "name": "Absorb",
+            "key": "absorb",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Acid Armor",
+            "key": "acid-armor",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Night Shade",
+            "key": "night-shade",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Poison Sting",
+            "key": "poison-sting",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Gun",
+            "key": "water-gun",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 1
+          },
+          {
+            "name": "Water Pulse",
+            "key": "water-pulse",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 12
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 16
+          },
+          {
+            "name": "Hex",
+            "key": "hex",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 20
+          },
+          {
+            "name": "Brine",
+            "key": "brine",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 24
+          },
+          {
+            "name": "Recover",
+            "key": "recover",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 28
+          },
+          {
+            "name": "Shadow Ball",
+            "key": "shadow-ball",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 32
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 36
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 43
+          },
+          {
+            "name": "Destiny Bond",
+            "key": "destiny-bond",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 48
+          },
+          {
+            "name": "Water Spout",
+            "key": "water-spout",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "level-up",
+            "learn_method_display": "Level Up",
+            "level": 54
+          },
+          {
+            "name": "Attract",
+            "key": "attract",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Blizzard",
+            "key": "blizzard",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Brine",
+            "key": "brine",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dark Pulse",
+            "key": "dark-pulse",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dazzling Gleam",
+            "key": "dazzling-gleam",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Dive",
+            "key": "dive",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Endure",
+            "key": "endure",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Energy Ball",
+            "key": "energy-ball",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Facade",
+            "key": "facade",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Drain",
+            "key": "giga-drain",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Giga Impact",
+            "key": "giga-impact",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hail",
+            "key": "hail",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hex",
+            "key": "hex",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hydro Pump",
+            "key": "hydro-pump",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Hyper Beam",
+            "key": "hyper-beam",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Ice Beam",
+            "key": "ice-beam",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Icy Wind",
+            "key": "icy-wind",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Imprison",
+            "key": "imprison",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Muddy Water",
+            "key": "muddy-water",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Protect",
+            "key": "protect",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Psychic",
+            "key": "psychic",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rain Dance",
+            "key": "rain-dance",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Rest",
+            "key": "rest",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Round",
+            "key": "round",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Safeguard",
+            "key": "safeguard",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Scald",
+            "key": "scald",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Shadow Ball",
+            "key": "shadow-ball",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sleep Talk",
+            "key": "sleep-talk",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Bomb",
+            "key": "sludge-bomb",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Sludge Wave",
+            "key": "sludge-wave",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Snore",
+            "key": "snore",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Substitute",
+            "key": "substitute",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Surf",
+            "key": "surf",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Taunt",
+            "key": "taunt",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trick",
+            "key": "trick",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Trick Room",
+            "key": "trick-room",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Waterfall",
+            "key": "waterfall",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Whirlpool",
+            "key": "whirlpool",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Will O Wisp",
+            "key": "will-o-wisp",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "machine",
+            "learn_method_display": "TM/TR/HM",
+            "level": 0
+          },
+          {
+            "name": "Poltergeist",
+            "key": "poltergeist",
+            "version_group": "sword-shield",
+            "version_group_display": "Sword Shield",
+            "version_groups": [
+              "sword-shield"
+            ],
+            "version_group_displays": [
+              "Sword Shield"
+            ],
+            "learn_method": "tutor",
+            "learn_method_display": "Tutor",
+            "level": 0
+          }
+        ]
+      },
+      "move_generations": [
+        "Generation VIII",
+        "Generation VII",
+        "Generation VI",
+        "Generation V"
       ]
     }
   }

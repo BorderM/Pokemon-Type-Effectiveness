@@ -22,6 +22,15 @@ class FormChoicesTests(unittest.TestCase):
         with patch.dict(FORM_BY_KEY, {'sample-a': first, 'sample-b': second}), patch.dict(FORMS_BY_BASE, {'sample': ['sample-a', 'sample-b']}):
             self.assertEqual(get_form_choices('sample-a'), [])
 
+    def test_newly_refreshed_form_has_profile_sprite_and_battle_choice(self):
+        choices = get_form_choices('chandelure-mega')
+        self.assertEqual({form['key'] for form in choices}, {'chandelure', 'chandelure-mega'})
+        response = self.client.get('/api/pokemon/profile?name=chandelure-mega')
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json['key'], 'chandelure-mega')
+        self.assertTrue(response.json['abilities'])
+        self.assertEqual(self.client.get('/static/sprites/chandelure-mega.png').status_code, 200)
+
     def test_palafin_distinguishes_stats_even_with_same_types(self):
         choices = get_form_choices('palafin-hero')
         self.assertEqual({f['key'] for f in choices}, {'palafin-zero', 'palafin-hero'})
