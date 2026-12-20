@@ -462,6 +462,8 @@
 
         </style>
         <title>Pokémon Stats</title>
+    <script src="/static/formSelector.js" defer></script>
+    <style>.form-selector { margin: .7rem auto; max-width: 100%; color: #111827 !important; } .form-selector label, .form-selector small { color: #111827 !important; } .form-selector label { display: block; font-weight: bold; } .form-selector select { display: block; width: 100%; min-height: 44px; margin-top: .3rem; padding: .5rem; border-radius: 6px; color: #111827; background: white; } .form-selector small { display: block; margin-top: .3rem; line-height: 1.5; overflow-wrap: anywhere; }</style>
     </head>
     <body
         class="bg-gray-900 text-white flex flex-col items-center justify-center min-h-screen w-full">
@@ -681,7 +683,7 @@
             }
 
             function createStatsCard(result) {
-                const canon = result.context_key || result.lookup_key || collapseKey(result.name);
+                const canon = result.name;
                 const existing = document.querySelector(`.result-card[data-name="${canon}"]`);
                 if (existing) {
                     scrollToNewCard(existing);
@@ -693,7 +695,7 @@
                 formDiv.setAttribute('data-pokemon', JSON.stringify(result));
                 formDiv.setAttribute('data-name', canon);
 
-                const displayName    = result.context_display || result.display_name || formatSuggestionName(canon);
+                const displayName    = result.display_name || result.context_display || formatSuggestionName(canon);
                 const profileUrl = `/pokemon/${encodeURIComponent(result.profile_key || canon || result.name)}`;
 
                 formDiv.innerHTML = `
@@ -723,6 +725,18 @@
                     ${renderStatRow('Total', result.stats.total)}
                     </div>
                 `;
+                const selector = createFormSelector(result, async key => {
+                    const response = await fetch(`/api/pokemon/stats?name=${encodeURIComponent(key)}&context=stats`);
+                    if (!response.ok) { handleSuggestionError('Form unavailable', key); return; }
+                    const next = (await response.json())[0];
+                    if (next.name === result.name) return;
+                    const existing = document.querySelector(`.result-card[data-name="${next.name}"]`);
+                    if (existing) { scrollToNewCard(existing); return; }
+                    const replacement = createStatsCard(next);
+                    if (replacement) formDiv.replaceWith(replacement);
+                    updateLocalStorage();
+                });
+                if (selector) formDiv.querySelector('h2').after(selector);
                 return formDiv;
             }
 

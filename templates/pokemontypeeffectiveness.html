@@ -745,6 +745,8 @@
     .type-fairy { background: #D685AD; }
     .type-none { background: #4B5563; }
   </style>
+  <script src="/static/formSelector.js" defer></script>
+  <style>.form-selector { margin: .7rem auto; max-width: 100%; color: #e2e8f0; } .form-selector label { display: block; font-weight: bold; } .form-selector select { display: block; width: 100%; min-height: 44px; margin-top: .3rem; padding: .5rem; border-radius: 6px; color: #111827; background: white; } .form-selector small { display: block; margin-top: .3rem; line-height: 1.5; overflow-wrap: anywhere; }</style>
 </head>
 <body class="text-white flex flex-col items-center min-h-full w-full">
   <header>
@@ -1011,10 +1013,10 @@
         } else {
           const query = input.value.trim();
           if (!query) return;
-          canon = suggestionKeys.length ? suggestionKeys[0] : collapseKey(query);
+          canon = PROCESSED_CACHE[query.toLowerCase()] ? query.toLowerCase() : (suggestionKeys.length ? suggestionKeys[0] : collapseKey(query));
         }
 
-        const rep = pickRepresentative(canon);
+        const rep = PROCESSED_CACHE[canon] ? canon : pickRepresentative(canon);
 
         const alreadyDisplayed = [...document.getElementById('main-result').children].some(
           c => (JSON.parse(c.dataset.pokemon).lookup_key || JSON.parse(c.dataset.pokemon).display_name) === canon
@@ -1040,8 +1042,8 @@
       }
 
       function renderPokemon(r) {
-        r.lookup_key = r.context_key || collapseKey(r.name);
-        r.display_name = r.context_display || formatDisplayName(r.lookup_key);
+        r.lookup_key = r.name;
+        r.display_name = r.display_name || r.context_display || formatDisplayName(r.lookup_key);
         const main = document.getElementById('main-result');
         const cards = [...main.children].map(c => JSON.parse(c.dataset.pokemon));
 
@@ -1175,6 +1177,20 @@
             })
             .join('')}
         `;
+        const selector = createFormSelector(r, async key => {
+          const response = await fetch(`/api/pokemon/info?name=${encodeURIComponent(key)}&context=types`);
+          if (!response.ok) { showError('Form unavailable'); return; }
+          const next = (await response.json())[0];
+          if (next.name === r.name) return;
+          next.lookup_key = next.name;
+          const other = [...mainResult.children].find(card => card !== d && JSON.parse(card.dataset.pokemon).name === next.name);
+          if (other) { other.scrollIntoView({block: 'nearest'}); return; }
+          addToHistory(r);
+          d.replaceWith(createCard(next));
+          currentPokemon = next;
+          saveState();
+        });
+        if (selector) d.querySelector('h2').after(selector);
         d.querySelector('.minimize-button').addEventListener('click', () => {
           addToHistory(r);
           d.remove();

@@ -288,6 +288,31 @@ def clean_label(value):
     return (value or '').replace('-', ' ').replace('_', ' ').title()
 
 
+def get_form_choices(key):
+    """Battle-distinct forms from the live processed cache, not collapse metadata."""
+    form = FORM_BY_KEY.get(key)
+    if not form:
+        return []
+    seen = set()
+    choices = []
+    for form_key in FORMS_BY_BASE.get(form['species'], []):
+        candidate = FORM_BY_KEY[form_key]
+        signature = (tuple(sorted(candidate.get('types', []))), tuple(
+            candidate.get('stats', {}).get(stat) for stat in
+            ('hp', 'attack', 'defense', 'special_attack', 'special_defense', 'speed')
+        ))
+        if signature in seen:
+            continue
+        seen.add(signature)
+        choices.append({
+            'key': form_key,
+            'display_name': FORM_REFERENCE.get(form_key, {}).get('raw_display') or candidate.get('display_name') or clean_label(form_key),
+            'types': candidate.get('types', []),
+            'stats': candidate.get('stats', {}),
+        })
+    return choices if len(choices) > 1 else []
+
+
 def get_species_forms(species):
     forms = []
     seen = set()
@@ -423,6 +448,7 @@ def get_profile_payload(raw_name):
         'bulbapedia_page': meta.get('bulbapedia_page'),
         'bulbapedia_url': meta.get('bulbapedia_url'),
         'forms': get_species_forms(species),
+        'battle_forms': get_form_choices(key),
         'form_notes': notes,
         'abilities': abilities,
         'moves_by_generation': moves_by_generation,
@@ -792,24 +818,22 @@ async def api_info():
     if context not in {'types', 'stats'}:
         context = 'stats' if request.path.endswith('/stats') else 'types'
 
-    real = resolve_form_key(raw, context=context)
+    # Exact cache keys must survive even when context collapse metadata points to
+    # an equivalent form (e.g. Rapid Strike on the stats page or Gmax art).
+    real = raw if raw in FORM_BY_KEY else resolve_form_key(raw, context=context)
     if not real:
         return jsonify({'error': 'Pokémon not found. Please check the name or select a suggestion.'}), 404
 
-    proc = get_resource_path('processed_pokemon_cache.json')
-    processed = json.load(open(proc))
-    if real not in {p['name'] for p in processed}:
-        await process_pokemon_data([real], processed)
-        json.dump(processed, open(proc,'w'), indent=2)
-
-    p = next((x for x in processed if x['name']==real),None)
+    p = FORM_BY_KEY.get(real)
     if not p:
-        return jsonify({'error':'Not found'}),404
+        return jsonify({'error': 'Not found'}), 404
 
     result = dict(p)
     result.update(get_form_meta(real, context=context))
-    result['lookup_key'] = result['context_key']
-    result['display_name'] = result['context_display']
+    result['profile_key'] = real
+    result['battle_forms'] = get_form_choices(real)
+    result['lookup_key'] = real
+    result['display_name'] = FORM_REFERENCE.get(real, {}).get('raw_display') or p.get('display_name') or clean_label(real)
     return jsonify([result])
 
 @app.route('/api/pokemon/suggestions')

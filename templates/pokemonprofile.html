@@ -6,6 +6,8 @@
   <link rel="icon" href="/static/favicon.ico">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="/static/app_mobile.css">
+  <script src="/static/formSelector.js" defer></script>
+  <style>.form-selector { margin: .8rem auto; max-width: 100%; text-align: left; color: #e2e8f0; } .form-selector label { display: block; font-weight: bold; } .form-selector select { display: block; width: 100%; margin-top: .3rem; min-height: 44px; } .form-selector small { display: block; margin-top: .4rem; line-height: 1.5; overflow-wrap: anywhere; }</style>
   <title>Pokémon Profile</title>
   <style>
     :root { --page-bg: #111827; --panel: #1f2937; --panel-2: #263244; --line: rgba(148,163,184,.24); --profile-sticky-top: 178px; --profile-header-height: 168px; }
@@ -420,7 +422,8 @@ function renderProfile(profile) {
           ${renderSprite(profile.sprite_candidates || [profile.sprite_url], profile.display_name)}
           <div>${typeList(profile.types)}</div>
           <p class="muted mt-2">${escapeHtml(profile.species_display || profile.species)}</p>
-          <div class="mt-3 flex justify-center gap-2 flex-wrap"><a class="text-blue-300 underline" href="/typeeffectiveness?name=${encodeURIComponent(profile.type_lookup_key || profile.key)}">Type page</a><a class="text-blue-300 underline" href="/stats?name=${encodeURIComponent(profile.stats_lookup_key || profile.key)}">Stats page</a></div>
+          <div id="profile-form-selector"></div>
+          <div class="mt-3 flex justify-center gap-2 flex-wrap"><a class="text-blue-300 underline" href="/typeeffectiveness?name=${encodeURIComponent(profile.key)}">Type page</a><a class="text-blue-300 underline" href="/stats?name=${encodeURIComponent(profile.key)}">Stats page</a></div>
           ${notes}
         </section>
         <div class="profile-toolbar profile-side-toolbar"><button id="toggle-profile-sections" class="profile-tool-btn" type="button">Expand all</button></div>
@@ -439,6 +442,8 @@ function renderProfile(profile) {
       </div>
     </div>`;
   wireCollapsibleControls();
+  const formSelector = createFormSelector(profile, fetchProfile);
+  if (formSelector) document.getElementById('profile-form-selector').appendChild(formSelector);
   wireProfileHistory();
   wireMoveControls(profile);
 }
