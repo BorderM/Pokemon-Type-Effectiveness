@@ -790,9 +790,11 @@
                 errorMessageDiv.innerHTML = `
                     <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative text-center" role="alert">
                         <strong class="font-bold">Error:</strong>
-                        <span class="block sm:inline">Pokémon ${pokemonName} could not be found. Please enter a new name.</span>
+                        <span class="block sm:inline"></span>
                     </div>
                 `;
+                const message = errorMessageDiv.querySelector('span');
+                message.textContent = `Pokémon ${pokemonName} could not be found. Please enter a new name.`;
                 setTimeout(() => {
                     errorMessageDiv.innerHTML = '';
                 }, 3000);

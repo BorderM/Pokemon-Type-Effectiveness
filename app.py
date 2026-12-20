@@ -908,9 +908,9 @@ def api_typeeffectiveness():
         return jsonify({ 'error': 'type1 is required' }), 400
 
     try:
-        data_list = [TYPE_CHART[t1]]
+        data_list = [{'damage_relations': TYPE_CHART[t1]}]
         if t2:
-            data_list.append(TYPE_CHART[t2])
+            data_list.append({'damage_relations': TYPE_CHART[t2]})
 
         result = calculate_type_effectiveness(data_list)
         return jsonify(result)

@@ -380,7 +380,7 @@
                             : 1;
 
                 for (const o of arr) {
-                    damage[o.name] = (damage[o.name] || 1) * mult;
+                    damage[o.name] = (damage[o.name] ?? 1) * mult;
                 }
                 }
             }
