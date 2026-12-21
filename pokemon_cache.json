@@ -1,5 +1,5 @@
 {
-  "count": 1302,
+  "count": 1351,
   "next": null,
   "previous": null,
   "results": [
@@ -2368,11 +2368,11 @@
       "url": "https://pokeapi.co/api/v2/pokemon/591/"
     },
     {
-      "name": "frillish",
+      "name": "frillish-male",
       "url": "https://pokeapi.co/api/v2/pokemon/592/"
     },
     {
-      "name": "jellicent",
+      "name": "jellicent-male",
       "url": "https://pokeapi.co/api/v2/pokemon/593/"
     },
     {
@@ -2672,7 +2672,7 @@
       "url": "https://pokeapi.co/api/v2/pokemon/667/"
     },
     {
-      "name": "pyroar",
+      "name": "pyroar-male",
       "url": "https://pokeapi.co/api/v2/pokemon/668/"
     },
     {
@@ -5210,6 +5210,202 @@
     {
       "name": "terapagos-stellar",
       "url": "https://pokeapi.co/api/v2/pokemon/10277/"
+    },
+    {
+      "name": "clefable-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10278/"
+    },
+    {
+      "name": "victreebel-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10279/"
+    },
+    {
+      "name": "starmie-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10280/"
+    },
+    {
+      "name": "dragonite-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10281/"
+    },
+    {
+      "name": "meganium-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10282/"
+    },
+    {
+      "name": "feraligatr-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10283/"
+    },
+    {
+      "name": "skarmory-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10284/"
+    },
+    {
+      "name": "froslass-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10285/"
+    },
+    {
+      "name": "emboar-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10286/"
+    },
+    {
+      "name": "excadrill-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10287/"
+    },
+    {
+      "name": "scolipede-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10288/"
+    },
+    {
+      "name": "scrafty-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10289/"
+    },
+    {
+      "name": "eelektross-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10290/"
+    },
+    {
+      "name": "chandelure-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10291/"
+    },
+    {
+      "name": "chesnaught-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10292/"
+    },
+    {
+      "name": "delphox-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10293/"
+    },
+    {
+      "name": "greninja-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10294/"
+    },
+    {
+      "name": "pyroar-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10295/"
+    },
+    {
+      "name": "floette-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10296/"
+    },
+    {
+      "name": "malamar-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10297/"
+    },
+    {
+      "name": "barbaracle-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10298/"
+    },
+    {
+      "name": "dragalge-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10299/"
+    },
+    {
+      "name": "hawlucha-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10300/"
+    },
+    {
+      "name": "zygarde-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10301/"
+    },
+    {
+      "name": "drampa-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10302/"
+    },
+    {
+      "name": "falinks-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10303/"
+    },
+    {
+      "name": "raichu-mega-x",
+      "url": "https://pokeapi.co/api/v2/pokemon/10304/"
+    },
+    {
+      "name": "raichu-mega-y",
+      "url": "https://pokeapi.co/api/v2/pokemon/10305/"
+    },
+    {
+      "name": "chimecho-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10306/"
+    },
+    {
+      "name": "absol-mega-z",
+      "url": "https://pokeapi.co/api/v2/pokemon/10307/"
+    },
+    {
+      "name": "staraptor-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10308/"
+    },
+    {
+      "name": "garchomp-mega-z",
+      "url": "https://pokeapi.co/api/v2/pokemon/10309/"
+    },
+    {
+      "name": "lucario-mega-z",
+      "url": "https://pokeapi.co/api/v2/pokemon/10310/"
+    },
+    {
+      "name": "heatran-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10311/"
+    },
+    {
+      "name": "darkrai-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10312/"
+    },
+    {
+      "name": "golurk-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10313/"
+    },
+    {
+      "name": "meowstic-male-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10314/"
+    },
+    {
+      "name": "crabominable-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10315/"
+    },
+    {
+      "name": "golisopod-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10316/"
+    },
+    {
+      "name": "magearna-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10317/"
+    },
+    {
+      "name": "magearna-original-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10318/"
+    },
+    {
+      "name": "zeraora-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10319/"
+    },
+    {
+      "name": "scovillain-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10320/"
+    },
+    {
+      "name": "glimmora-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10321/"
+    },
+    {
+      "name": "tatsugiri-curly-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10322/"
+    },
+    {
+      "name": "tatsugiri-droopy-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10323/"
+    },
+    {
+      "name": "tatsugiri-stretchy-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10324/"
+    },
+    {
+      "name": "baxcalibur-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10325/"
+    },
+    {
+      "name": "meowstic-female-mega",
+      "url": "https://pokeapi.co/api/v2/pokemon/10326/"
     }
   ]
 }

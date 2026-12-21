@@ -1,15 +1,10 @@
 from flask import Flask, request, jsonify, render_template
 from flask import send_from_directory
-import aiohttp
-import asyncio
 import os
 import sys
 import json
-import ssl
-import certifi
 import logging
 import yaml
-from aiohttp import ClientTimeout
 from asgiref.wsgi import WsgiToAsgi
 from collections import defaultdict
 import traceback
@@ -288,6 +283,31 @@ def clean_label(value):
     return (value or '').replace('-', ' ').replace('_', ' ').title()
 
 
+def get_form_choices(key):
+    """Battle-distinct forms from the live processed cache, not collapse metadata."""
+    form = FORM_BY_KEY.get(key)
+    if not form:
+        return []
+    seen = set()
+    choices = []
+    for form_key in FORMS_BY_BASE.get(form['species'], []):
+        candidate = FORM_BY_KEY[form_key]
+        signature = (tuple(sorted(candidate.get('types', []))), tuple(
+            candidate.get('stats', {}).get(stat) for stat in
+            ('hp', 'attack', 'defense', 'special_attack', 'special_defense', 'speed')
+        ))
+        if signature in seen:
+            continue
+        seen.add(signature)
+        choices.append({
+            'key': form_key,
+            'display_name': FORM_REFERENCE.get(form_key, {}).get('raw_display') or candidate.get('display_name') or clean_label(form_key),
+            'types': candidate.get('types', []),
+            'stats': candidate.get('stats', {}),
+        })
+    return choices if len(choices) > 1 else []
+
+
 def get_species_forms(species):
     forms = []
     seen = set()
@@ -423,6 +443,7 @@ def get_profile_payload(raw_name):
         'bulbapedia_page': meta.get('bulbapedia_page'),
         'bulbapedia_url': meta.get('bulbapedia_url'),
         'forms': get_species_forms(species),
+        'battle_forms': get_form_choices(key),
         'form_notes': notes,
         'abilities': abilities,
         'moves_by_generation': moves_by_generation,
@@ -680,53 +701,6 @@ def get_evolution_conditions(details):
     # dedupe
     return [dict(t) for t in {tuple(x.items()) for x in conds}]
 
-# ─── AIOHTTP FETCH HELPERS ────────────────────────────────────────────
-async def create_aiohttp_session():
-    ctx = ssl.create_default_context(cafile=certifi.where())
-    timeout = ClientTimeout(total=REQUEST_TIMEOUT)
-    return aiohttp.ClientSession(
-        connector=aiohttp.TCPConnector(ssl=ctx),
-        timeout=timeout
-    )
-
-async def fetch(session, url):
-    try:
-        async with session.get(url) as r:
-            return await r.json() if r.status==200 else None
-    except Exception as e:
-        logger.error("Fetch error %s", e)
-        return None
-
-# ─── DYNAMIC CACHE FILLER ─────────────────────────────────────────────
-async def process_pokemon_data(names, processed):
-    session = await create_aiohttp_session()
-    async with session:
-        raw_cache = get_resource_path('pokemon_cache.json')
-        master     = json.load(open(raw_cache))
-        to_fetch   = {p['name']:p['url'] for p in master['results'] if p['name'] in names}
-        for name, url in to_fetch.items():
-            v = await fetch(session,url)
-            if not v: continue
-            # stats
-            stats = {s['stat']['name'].replace('-','_'):s['base_stat'] for s in v['stats']}
-            stats['total'] = sum(stats.values())
-            # types
-            type_urls = [t['type']['url'] for t in v['types']]
-            type_data = [d for d in (await asyncio.gather(*[fetch(session,u) for u in type_urls])) if d]
-            eff = calculate_type_effectiveness(type_data)
-            processed.append({
-                'name':         name,
-                'display_name': name.replace('-',' ').title(),
-                'form':         v['name'],
-                'id':           v['id'],
-                'species':      name.split('-',1)[0],
-                'form_name':    (v['name'].split('-',1)[1] if '-' in v['name'] else ''),
-                'sprite_url':   f"/static/sprites/{name}.png",
-                'types':        [t['type']['name'] for t in v['types']],
-                'effectiveness':eff,
-                'stats':        stats
-            })
-
 # ─── ROUTES ───────────────────────────────────────────────────────────
 @app.route('/')
 def index():
@@ -768,48 +742,38 @@ def page_natures():
 
 @app.route('/evolutions')
 def evolution():
-    # load processed cache
-    proc_path = PCACHE
-    try:
-        with open(proc_path, 'r', encoding='utf-8') as f:
-            processed = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        processed = []
-
     return render_template(
         'pokemonevolutions.html',
         collapse_map=json.dumps(FORM_COLLAPSE_MAP),
         forms_by_base_json=json.dumps(FORMS_BY_BASE),
-        processed_cache_json=json.dumps(processed),
+        processed_cache_json=json.dumps(PROCESSED),
         evolutions_json=json.dumps(EVOLUTIONS)
     )
 
 @app.route('/api/pokemon/info')
 @app.route('/api/pokemon/stats')
-async def api_info():
+def api_info():
     raw = request.args.get('name','').lower().strip()
     context = request.args.get('context')
     if context not in {'types', 'stats'}:
         context = 'stats' if request.path.endswith('/stats') else 'types'
 
-    real = resolve_form_key(raw, context=context)
+    # Exact cache keys must survive even when context collapse metadata points to
+    # an equivalent form (e.g. Rapid Strike on the stats page or Gmax art).
+    real = raw if raw in FORM_BY_KEY else resolve_form_key(raw, context=context)
     if not real:
         return jsonify({'error': 'Pokémon not found. Please check the name or select a suggestion.'}), 404
 
-    proc = get_resource_path('processed_pokemon_cache.json')
-    processed = json.load(open(proc))
-    if real not in {p['name'] for p in processed}:
-        await process_pokemon_data([real], processed)
-        json.dump(processed, open(proc,'w'), indent=2)
-
-    p = next((x for x in processed if x['name']==real),None)
+    p = FORM_BY_KEY.get(real)
     if not p:
-        return jsonify({'error':'Not found'}),404
+        return jsonify({'error': 'Not found'}), 404
 
     result = dict(p)
     result.update(get_form_meta(real, context=context))
-    result['lookup_key'] = result['context_key']
-    result['display_name'] = result['context_display']
+    result['profile_key'] = real
+    result['battle_forms'] = get_form_choices(real)
+    result['lookup_key'] = real
+    result['display_name'] = FORM_REFERENCE.get(real, {}).get('raw_display') or p.get('display_name') or clean_label(real)
     return jsonify([result])
 
 @app.route('/api/pokemon/suggestions')
@@ -908,9 +872,9 @@ def api_typeeffectiveness():
         return jsonify({ 'error': 'type1 is required' }), 400
 
     try:
-        data_list = [TYPE_CHART[t1]]
+        data_list = [{'damage_relations': TYPE_CHART[t1]}]
         if t2:
-            data_list.append(TYPE_CHART[t2])
+            data_list.append({'damage_relations': TYPE_CHART[t2]})
 
         result = calculate_type_effectiveness(data_list)
         return jsonify(result)

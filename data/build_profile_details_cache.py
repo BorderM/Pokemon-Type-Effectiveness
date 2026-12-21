@@ -289,6 +289,52 @@ def upsert_error(errors: List[Dict[str, Any]], key: str, species: str, message: 
     filtered.append({"key": key, "species": species, "error": message, "last_seen": utc_now()})
     return filtered
 
+def build_sharded_cache(args: argparse.Namespace, entries: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Update only selected runtime shards; keep peak memory to one shard."""
+    index = load_json(SHARDED_INDEX_PATH, {})
+    if not isinstance(index, dict) or not isinstance(index.get('key_to_shard'), dict):
+        raise ValueError('Invalid sharded profile index')
+    mapping = dict(index['key_to_shard'])
+    counts = dict(index.get('shard_counts') or {})
+    errors = list(index.get('errors') or [])
+    grouped: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for entry in entries:
+        key = entry['name']
+        grouped[key[0].lower() if key[0].isalnum() else 'other'].append(entry)
+    session = requests.Session()
+    ability_raw_cache: Dict[str, Dict[str, Any]] = {}
+    for shard_id, shard_entries in grouped.items():
+        path = os.path.join(SHARDED_DETAILS_DIR, f'{shard_id}.json')
+        shard = load_json(path, {})
+        profiles = shard.get('profiles', {}) if isinstance(shard, dict) else {}
+        if not isinstance(profiles, dict):
+            raise ValueError(f'Invalid profile shard: {path}')
+        changed = False
+        for entry in shard_entries:
+            key = entry['name']
+            species = entry.get('species') or key
+            if key in profiles and not args.force:
+                continue
+            try:
+                profiles[key] = build_for_pokemon(session, key, species, ability_raw_cache,
+                                                  args.timeout, args.pause)
+                mapping[key] = shard_id
+                errors = drop_errors_for_key(errors, key)
+                changed = True
+            except Exception as exc:
+                errors = upsert_error(errors, key, species, str(exc))
+            if args.pause:
+                time.sleep(args.pause)
+        if changed:
+            save_json(path, {'profiles': profiles})
+        counts[shard_id] = len(profiles)
+    index.update({'key_to_shard': mapping, 'shard_counts': counts,
+                  'profiles_cached': len(mapping), 'errors': errors,
+                  'errors_count': len(errors), 'generated_at': utc_now()})
+    save_json(SHARDED_INDEX_PATH, index)  # index follows its shard files
+    return index
+
+
 def build_cache(args: argparse.Namespace) -> Dict[str, Any]:
     if requests is None:
         raise SystemExit("The 'requests' package is required. Install requirements.txt first.")
@@ -305,6 +351,11 @@ def build_cache(args: argparse.Namespace) -> Dict[str, Any]:
         entries = [p for p in entries if p.get("name", "").lower() in selected_keys or p.get("species", "").lower() in selected_keys]
     if args.limit:
         entries = entries[:args.limit]
+
+    # Runtime prefers the sharded index. Write there directly when it exists;
+    # a newer single-file cache would otherwise be invisible to profile pages.
+    if os.path.exists(SHARDED_INDEX_PATH):
+        return build_sharded_cache(args, entries)
 
     existing = load_json(OUTPUT_PATH, {}) if args.resume else {}
     if not isinstance(existing, dict) or not isinstance(existing.get("profiles"), dict):
@@ -391,12 +442,22 @@ def cache_status() -> Dict[str, Any]:
 
     index = load_json(SHARDED_INDEX_PATH, {})
     if isinstance(index, dict) and isinstance(index.get("key_to_shard"), dict):
-        profiles = load_sharded_profiles(index)
-        missing = [k for k in keys if k not in profiles]
+        mapping = index['key_to_shard']
+        by_shard: Dict[str, List[str]] = defaultdict(list)
+        missing = [k for k in keys if k not in mapping]
+        for key in keys:
+            if key in mapping:
+                by_shard[mapping[key]].append(key)
+        for shard_id, shard_keys in by_shard.items():
+            shard = load_json(os.path.join(SHARDED_DETAILS_DIR, f'{shard_id}.json'), {})
+            profiles = shard.get('profiles', {}) if isinstance(shard, dict) else {}
+            missing.extend(key for key in shard_keys if key not in profiles)
+        missing_set = set(missing)
+        missing = [key for key in keys if key in missing_set]
         return {
             "cache_format": "sharded",
             "expected": len(keys),
-            "cached": len(profiles),
+            "cached": len(keys) - len(missing),
             "missing": len(missing),
             "missing_keys": missing,
             "index_profiles_cached": index.get("profiles_cached"),

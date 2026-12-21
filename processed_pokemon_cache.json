@@ -66962,5 +66962,2809 @@
       "speed": 85,
       "total": 700
     }
+  },
+  {
+    "name": "frillish-male",
+    "display_name": "Frillish Male",
+    "species": "frillish",
+    "form_name": "male",
+    "sprite_url": "/static/sprites/frillish-male.png",
+    "form": "frillish-male",
+    "id": 592,
+    "types": [
+      "water",
+      "ghost"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "grass",
+        "electric",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "fairy",
+        "flying",
+        "ground",
+        "psychic",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel",
+        "fire",
+        "water",
+        "ice",
+        "poison",
+        "bug"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "normal",
+        "fighting"
+      ]
+    },
+    "stats": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 50,
+      "special_attack": 65,
+      "special_defense": 85,
+      "speed": 40,
+      "total": 335
+    }
+  },
+  {
+    "name": "jellicent-male",
+    "display_name": "Jellicent Male",
+    "species": "jellicent",
+    "form_name": "male",
+    "sprite_url": "/static/sprites/jellicent-male.png",
+    "form": "jellicent-male",
+    "id": 593,
+    "types": [
+      "water",
+      "ghost"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "grass",
+        "electric",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "fairy",
+        "flying",
+        "ground",
+        "psychic",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel",
+        "fire",
+        "water",
+        "ice",
+        "poison",
+        "bug"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "normal",
+        "fighting"
+      ]
+    },
+    "stats": {
+      "hp": 100,
+      "attack": 60,
+      "defense": 70,
+      "special_attack": 85,
+      "special_defense": 105,
+      "speed": 60,
+      "total": 480
+    }
+  },
+  {
+    "name": "pyroar-male",
+    "display_name": "Pyroar Male",
+    "species": "pyroar",
+    "form_name": "male",
+    "sprite_url": "/static/sprites/pyroar-male.png",
+    "form": "pyroar-male",
+    "id": 668,
+    "types": [
+      "fire",
+      "normal"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground",
+        "rock",
+        "water",
+        "fighting"
+      ],
+      "normal_effective": [
+        "dark",
+        "dragon",
+        "electric",
+        "flying",
+        "normal",
+        "poison",
+        "psychic"
+      ],
+      "two_times_resistant": [
+        "bug",
+        "steel",
+        "fire",
+        "grass",
+        "ice",
+        "fairy"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "ghost"
+      ]
+    },
+    "stats": {
+      "hp": 86,
+      "attack": 68,
+      "defense": 72,
+      "special_attack": 109,
+      "special_defense": 66,
+      "speed": 106,
+      "total": 507
+    }
+  },
+  {
+    "name": "meowstic-male",
+    "display_name": "Meowstic Male",
+    "species": "meowstic",
+    "form_name": "male",
+    "sprite_url": "/static/sprites/meowstic-male.png",
+    "form": "meowstic-male",
+    "id": 678,
+    "types": [
+      "psychic"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "bug",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "fairy",
+        "fire",
+        "flying",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "fighting",
+        "psychic"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 74,
+      "attack": 48,
+      "defense": 76,
+      "special_attack": 83,
+      "special_defense": 81,
+      "speed": 104,
+      "total": 466
+    }
+  },
+  {
+    "name": "mimikyu-totem-disguised",
+    "display_name": "Mimikyu Totem Disguised",
+    "species": "mimikyu",
+    "form_name": "totem-disguised",
+    "sprite_url": "/static/sprites/mimikyu-totem-disguised.png",
+    "form": "mimikyu-totem-disguised",
+    "id": 10144,
+    "types": [
+      "ghost",
+      "fairy"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ghost",
+        "steel"
+      ],
+      "normal_effective": [
+        "dark",
+        "electric",
+        "fairy",
+        "fire",
+        "flying",
+        "grass",
+        "ground",
+        "ice",
+        "poison",
+        "psychic",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [],
+      "four_times_resistant": [
+        "bug"
+      ],
+      "immune": [
+        "normal",
+        "fighting",
+        "dragon"
+      ]
+    },
+    "stats": {
+      "hp": 55,
+      "attack": 90,
+      "defense": 80,
+      "special_attack": 50,
+      "special_defense": 105,
+      "speed": 96,
+      "total": 476
+    }
+  },
+  {
+    "name": "clefable-mega",
+    "display_name": "Clefable Mega",
+    "species": "clefable",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/clefable-mega.png",
+    "form": "clefable-mega",
+    "id": 10278,
+    "types": [
+      "fairy",
+      "flying"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "poison",
+        "steel",
+        "rock",
+        "electric",
+        "ice"
+      ],
+      "normal_effective": [
+        "fairy",
+        "fire",
+        "flying",
+        "ghost",
+        "normal",
+        "psychic",
+        "water"
+      ],
+      "two_times_resistant": [
+        "dark",
+        "grass"
+      ],
+      "four_times_resistant": [
+        "fighting",
+        "bug"
+      ],
+      "immune": [
+        "dragon",
+        "ground"
+      ]
+    },
+    "stats": {
+      "hp": 95,
+      "attack": 80,
+      "defense": 93,
+      "special_attack": 135,
+      "special_defense": 110,
+      "speed": 70,
+      "total": 583
+    }
+  },
+  {
+    "name": "victreebel-mega",
+    "display_name": "Victreebel Mega",
+    "species": "victreebel",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/victreebel-mega.png",
+    "form": "victreebel-mega",
+    "id": 10279,
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "flying",
+        "fire",
+        "ice",
+        "psychic"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "dragon",
+        "ghost",
+        "ground",
+        "normal",
+        "poison",
+        "rock",
+        "steel"
+      ],
+      "two_times_resistant": [
+        "water",
+        "electric",
+        "fighting",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "grass"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 80,
+      "attack": 125,
+      "defense": 85,
+      "special_attack": 135,
+      "special_defense": 95,
+      "speed": 70,
+      "total": 590
+    }
+  },
+  {
+    "name": "starmie-mega",
+    "display_name": "Starmie Mega",
+    "species": "starmie",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/starmie-mega.png",
+    "form": "starmie-mega",
+    "id": 10280,
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "grass",
+        "electric",
+        "bug",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "fairy",
+        "flying",
+        "ground",
+        "normal",
+        "poison",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel",
+        "fire",
+        "water",
+        "ice",
+        "fighting",
+        "psychic"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 60,
+      "attack": 100,
+      "defense": 105,
+      "special_attack": 130,
+      "special_defense": 105,
+      "speed": 120,
+      "total": 620
+    }
+  },
+  {
+    "name": "dragonite-mega",
+    "display_name": "Dragonite Mega",
+    "species": "dragonite",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/dragonite-mega.png",
+    "form": "dragonite-mega",
+    "id": 10281,
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "ice"
+      ],
+      "super_effective": [
+        "dragon",
+        "fairy",
+        "rock"
+      ],
+      "normal_effective": [
+        "dark",
+        "electric",
+        "flying",
+        "ghost",
+        "normal",
+        "poison",
+        "psychic",
+        "steel"
+      ],
+      "two_times_resistant": [
+        "fire",
+        "water",
+        "fighting",
+        "bug"
+      ],
+      "four_times_resistant": [
+        "grass"
+      ],
+      "immune": [
+        "ground"
+      ]
+    },
+    "stats": {
+      "hp": 91,
+      "attack": 124,
+      "defense": 115,
+      "special_attack": 145,
+      "special_defense": 125,
+      "speed": 100,
+      "total": 700
+    }
+  },
+  {
+    "name": "meganium-mega",
+    "display_name": "Meganium Mega",
+    "species": "meganium",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/meganium-mega.png",
+    "form": "meganium-mega",
+    "id": 10282,
+    "types": [
+      "grass",
+      "fairy"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "poison"
+      ],
+      "super_effective": [
+        "flying",
+        "fire",
+        "ice",
+        "steel"
+      ],
+      "normal_effective": [
+        "bug",
+        "fairy",
+        "ghost",
+        "normal",
+        "psychic",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "ground",
+        "water",
+        "grass",
+        "electric",
+        "fighting",
+        "dark"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "dragon"
+      ]
+    },
+    "stats": {
+      "hp": 80,
+      "attack": 92,
+      "defense": 115,
+      "special_attack": 143,
+      "special_defense": 115,
+      "speed": 80,
+      "total": 625
+    }
+  },
+  {
+    "name": "feraligatr-mega",
+    "display_name": "Feraligatr Mega",
+    "species": "feraligatr",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/feraligatr-mega.png",
+    "form": "feraligatr-mega",
+    "id": 10283,
+    "types": [
+      "water",
+      "dragon"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "dragon",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "electric",
+        "fighting",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel"
+      ],
+      "four_times_resistant": [
+        "fire",
+        "water"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 85,
+      "attack": 160,
+      "defense": 125,
+      "special_attack": 89,
+      "special_defense": 93,
+      "speed": 78,
+      "total": 630
+    }
+  },
+  {
+    "name": "skarmory-mega",
+    "display_name": "Skarmory Mega",
+    "species": "skarmory",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/skarmory-mega.png",
+    "form": "skarmory-mega",
+    "id": 10284,
+    "types": [
+      "steel",
+      "flying"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "fire",
+        "electric"
+      ],
+      "normal_effective": [
+        "dark",
+        "fighting",
+        "ghost",
+        "ice",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "flying",
+        "steel",
+        "psychic",
+        "dragon",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "bug",
+        "grass"
+      ],
+      "immune": [
+        "ground",
+        "poison"
+      ]
+    },
+    "stats": {
+      "hp": 65,
+      "attack": 140,
+      "defense": 110,
+      "special_attack": 40,
+      "special_defense": 100,
+      "speed": 110,
+      "total": 565
+    }
+  },
+  {
+    "name": "froslass-mega",
+    "display_name": "Froslass Mega",
+    "species": "froslass",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/froslass-mega.png",
+    "form": "froslass-mega",
+    "id": 10285,
+    "types": [
+      "ice",
+      "ghost"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "rock",
+        "steel",
+        "fire",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "fairy",
+        "flying",
+        "grass",
+        "ground",
+        "psychic",
+        "water"
+      ],
+      "two_times_resistant": [
+        "ice",
+        "poison",
+        "bug"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "fighting",
+        "normal"
+      ]
+    },
+    "stats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 70,
+      "special_attack": 140,
+      "special_defense": 100,
+      "speed": 120,
+      "total": 580
+    }
+  },
+  {
+    "name": "emboar-mega",
+    "display_name": "Emboar Mega",
+    "species": "emboar",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/emboar-mega.png",
+    "form": "emboar-mega",
+    "id": 10286,
+    "types": [
+      "fire",
+      "fighting"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground",
+        "water",
+        "flying",
+        "psychic"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "fairy",
+        "fighting",
+        "ghost",
+        "normal",
+        "poison",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel",
+        "fire",
+        "grass",
+        "ice",
+        "dark"
+      ],
+      "four_times_resistant": [
+        "bug"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 110,
+      "attack": 148,
+      "defense": 75,
+      "special_attack": 110,
+      "special_defense": 110,
+      "speed": 75,
+      "total": 628
+    }
+  },
+  {
+    "name": "excadrill-mega",
+    "display_name": "Excadrill Mega",
+    "species": "excadrill",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/excadrill-mega.png",
+    "form": "excadrill-mega",
+    "id": 10287,
+    "types": [
+      "ground",
+      "steel"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "water",
+        "fighting",
+        "ground",
+        "fire"
+      ],
+      "normal_effective": [
+        "dark",
+        "ghost",
+        "grass",
+        "ice"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "flying",
+        "bug",
+        "steel",
+        "psychic",
+        "dragon",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "rock"
+      ],
+      "immune": [
+        "poison",
+        "electric"
+      ]
+    },
+    "stats": {
+      "hp": 110,
+      "attack": 165,
+      "defense": 100,
+      "special_attack": 65,
+      "special_defense": 65,
+      "speed": 103,
+      "total": 608
+    }
+  },
+  {
+    "name": "scolipede-mega",
+    "display_name": "Scolipede Mega",
+    "species": "scolipede",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/scolipede-mega.png",
+    "form": "scolipede-mega",
+    "id": 10288,
+    "types": [
+      "bug",
+      "poison"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "flying",
+        "rock",
+        "fire",
+        "psychic"
+      ],
+      "normal_effective": [
+        "dark",
+        "dragon",
+        "electric",
+        "ghost",
+        "ground",
+        "ice",
+        "normal",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "poison",
+        "bug",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "fighting",
+        "grass"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 60,
+      "attack": 140,
+      "defense": 149,
+      "special_attack": 75,
+      "special_defense": 99,
+      "speed": 62,
+      "total": 585
+    }
+  },
+  {
+    "name": "scrafty-mega",
+    "display_name": "Scrafty Mega",
+    "species": "scrafty",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/scrafty-mega.png",
+    "form": "scrafty-mega",
+    "id": 10289,
+    "types": [
+      "dark",
+      "fighting"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "fairy"
+      ],
+      "super_effective": [
+        "fighting",
+        "flying"
+      ],
+      "normal_effective": [
+        "bug",
+        "dragon",
+        "electric",
+        "fire",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "ghost",
+        "rock"
+      ],
+      "four_times_resistant": [
+        "dark"
+      ],
+      "immune": [
+        "psychic"
+      ]
+    },
+    "stats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 135,
+      "special_attack": 55,
+      "special_defense": 135,
+      "speed": 68,
+      "total": 588
+    }
+  },
+  {
+    "name": "eelektross-mega",
+    "display_name": "Eelektross Mega",
+    "species": "eelektross",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/eelektross-mega.png",
+    "form": "eelektross-mega",
+    "id": 10290,
+    "types": [
+      "electric"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "dragon",
+        "fairy",
+        "fighting",
+        "fire",
+        "ghost",
+        "grass",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "flying",
+        "steel",
+        "electric"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 85,
+      "attack": 145,
+      "defense": 80,
+      "special_attack": 135,
+      "special_defense": 90,
+      "speed": 80,
+      "total": 615
+    }
+  },
+  {
+    "name": "chandelure-mega",
+    "display_name": "Chandelure Mega",
+    "species": "chandelure",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/chandelure-mega.png",
+    "form": "chandelure-mega",
+    "id": 10291,
+    "types": [
+      "ghost",
+      "fire"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ghost",
+        "dark",
+        "ground",
+        "rock",
+        "water"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "flying",
+        "psychic"
+      ],
+      "two_times_resistant": [
+        "poison",
+        "steel",
+        "fire",
+        "grass",
+        "ice",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "bug"
+      ],
+      "immune": [
+        "normal",
+        "fighting"
+      ]
+    },
+    "stats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 110,
+      "special_attack": 175,
+      "special_defense": 110,
+      "speed": 90,
+      "total": 620
+    }
+  },
+  {
+    "name": "chesnaught-mega",
+    "display_name": "Chesnaught Mega",
+    "species": "chesnaught",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/chesnaught-mega.png",
+    "form": "chesnaught-mega",
+    "id": 10292,
+    "types": [
+      "grass",
+      "fighting"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "flying"
+      ],
+      "super_effective": [
+        "poison",
+        "fire",
+        "ice",
+        "psychic",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dragon",
+        "fighting",
+        "ghost",
+        "normal",
+        "steel"
+      ],
+      "two_times_resistant": [
+        "ground",
+        "water",
+        "grass",
+        "electric",
+        "rock",
+        "dark"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 88,
+      "attack": 137,
+      "defense": 172,
+      "special_attack": 74,
+      "special_defense": 115,
+      "speed": 44,
+      "total": 630
+    }
+  },
+  {
+    "name": "delphox-mega",
+    "display_name": "Delphox Mega",
+    "species": "delphox",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/delphox-mega.png",
+    "form": "delphox-mega",
+    "id": 10293,
+    "types": [
+      "fire",
+      "psychic"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground",
+        "rock",
+        "water",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "bug",
+        "dragon",
+        "electric",
+        "flying",
+        "normal",
+        "poison"
+      ],
+      "two_times_resistant": [
+        "steel",
+        "fire",
+        "grass",
+        "ice",
+        "fairy",
+        "fighting",
+        "psychic"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 75,
+      "attack": 69,
+      "defense": 72,
+      "special_attack": 159,
+      "special_defense": 125,
+      "speed": 134,
+      "total": 634
+    }
+  },
+  {
+    "name": "greninja-mega",
+    "display_name": "Greninja Mega",
+    "species": "greninja",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/greninja-mega.png",
+    "form": "greninja-mega",
+    "id": 10294,
+    "types": [
+      "water",
+      "dark"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "grass",
+        "electric",
+        "fighting",
+        "bug",
+        "fairy"
+      ],
+      "normal_effective": [
+        "dragon",
+        "flying",
+        "ground",
+        "normal",
+        "poison",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel",
+        "fire",
+        "water",
+        "ice",
+        "ghost",
+        "dark"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "psychic"
+      ]
+    },
+    "stats": {
+      "hp": 72,
+      "attack": 125,
+      "defense": 77,
+      "special_attack": 133,
+      "special_defense": 81,
+      "speed": 142,
+      "total": 630
+    }
+  },
+  {
+    "name": "pyroar-mega",
+    "display_name": "Pyroar Mega",
+    "species": "pyroar",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/pyroar-mega.png",
+    "form": "pyroar-mega",
+    "id": 10295,
+    "types": [
+      "fire",
+      "normal"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground",
+        "rock",
+        "water",
+        "fighting"
+      ],
+      "normal_effective": [
+        "dark",
+        "dragon",
+        "electric",
+        "flying",
+        "normal",
+        "poison",
+        "psychic"
+      ],
+      "two_times_resistant": [
+        "bug",
+        "steel",
+        "fire",
+        "grass",
+        "ice",
+        "fairy"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "ghost"
+      ]
+    },
+    "stats": {
+      "hp": 86,
+      "attack": 88,
+      "defense": 92,
+      "special_attack": 129,
+      "special_defense": 86,
+      "speed": 126,
+      "total": 607
+    }
+  },
+  {
+    "name": "floette-mega",
+    "display_name": "Floette Mega",
+    "species": "floette",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/floette-mega.png",
+    "form": "floette-mega",
+    "id": 10296,
+    "types": [
+      "fairy"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "poison",
+        "steel"
+      ],
+      "normal_effective": [
+        "electric",
+        "fairy",
+        "fire",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "psychic",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "fighting",
+        "bug",
+        "dark"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "dragon"
+      ]
+    },
+    "stats": {
+      "hp": 74,
+      "attack": 85,
+      "defense": 87,
+      "special_attack": 155,
+      "special_defense": 148,
+      "speed": 102,
+      "total": 651
+    }
+  },
+  {
+    "name": "malamar-mega",
+    "display_name": "Malamar Mega",
+    "species": "malamar",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/malamar-mega.png",
+    "form": "malamar-mega",
+    "id": 10297,
+    "types": [
+      "dark",
+      "psychic"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "bug"
+      ],
+      "super_effective": [
+        "fairy"
+      ],
+      "normal_effective": [
+        "dark",
+        "dragon",
+        "electric",
+        "fighting",
+        "fire",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [],
+      "four_times_resistant": [],
+      "immune": [
+        "psychic"
+      ]
+    },
+    "stats": {
+      "hp": 86,
+      "attack": 102,
+      "defense": 88,
+      "special_attack": 98,
+      "special_defense": 120,
+      "speed": 88,
+      "total": 582
+    }
+  },
+  {
+    "name": "barbaracle-mega",
+    "display_name": "Barbaracle Mega",
+    "species": "barbaracle",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/barbaracle-mega.png",
+    "form": "barbaracle-mega",
+    "id": 10298,
+    "types": [
+      "rock",
+      "fighting"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "fighting",
+        "ground",
+        "steel",
+        "water",
+        "grass",
+        "psychic",
+        "fairy"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "flying",
+        "ghost",
+        "ice"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "poison",
+        "fire",
+        "rock",
+        "bug",
+        "dark"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 72,
+      "attack": 140,
+      "defense": 130,
+      "special_attack": 64,
+      "special_defense": 106,
+      "speed": 88,
+      "total": 600
+    }
+  },
+  {
+    "name": "dragalge-mega",
+    "display_name": "Dragalge Mega",
+    "species": "dragalge",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/dragalge-mega.png",
+    "form": "dragalge-mega",
+    "id": 10299,
+    "types": [
+      "poison",
+      "dragon"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground",
+        "psychic",
+        "ice",
+        "dragon"
+      ],
+      "normal_effective": [
+        "dark",
+        "fairy",
+        "flying",
+        "ghost",
+        "normal",
+        "rock",
+        "steel"
+      ],
+      "two_times_resistant": [
+        "fighting",
+        "poison",
+        "bug",
+        "fire",
+        "water",
+        "electric"
+      ],
+      "four_times_resistant": [
+        "grass"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 65,
+      "attack": 85,
+      "defense": 105,
+      "special_attack": 132,
+      "special_defense": 163,
+      "speed": 44,
+      "total": 594
+    }
+  },
+  {
+    "name": "hawlucha-mega",
+    "display_name": "Hawlucha Mega",
+    "species": "hawlucha",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/hawlucha-mega.png",
+    "form": "hawlucha-mega",
+    "id": 10300,
+    "types": [
+      "fighting",
+      "flying"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "flying",
+        "psychic",
+        "fairy",
+        "electric",
+        "ice"
+      ],
+      "normal_effective": [
+        "dragon",
+        "fire",
+        "ghost",
+        "normal",
+        "poison",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "dark",
+        "fighting",
+        "grass"
+      ],
+      "four_times_resistant": [
+        "bug"
+      ],
+      "immune": [
+        "ground"
+      ]
+    },
+    "stats": {
+      "hp": 78,
+      "attack": 137,
+      "defense": 100,
+      "special_attack": 74,
+      "special_defense": 93,
+      "speed": 118,
+      "total": 600
+    }
+  },
+  {
+    "name": "zygarde-mega",
+    "display_name": "Zygarde Mega",
+    "species": "zygarde",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/zygarde-mega.png",
+    "form": "zygarde-mega",
+    "id": 10301,
+    "types": [
+      "dragon",
+      "ground"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "ice"
+      ],
+      "super_effective": [
+        "dragon",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "fighting",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "normal",
+        "psychic",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "fire",
+        "poison",
+        "rock"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "electric"
+      ]
+    },
+    "stats": {
+      "hp": 216,
+      "attack": 70,
+      "defense": 91,
+      "special_attack": 216,
+      "special_defense": 85,
+      "speed": 100,
+      "total": 778
+    }
+  },
+  {
+    "name": "drampa-mega",
+    "display_name": "Drampa Mega",
+    "species": "drampa",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/drampa-mega.png",
+    "form": "drampa-mega",
+    "id": 10302,
+    "types": [
+      "normal",
+      "dragon"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "fighting",
+        "ice",
+        "dragon",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "flying",
+        "ground",
+        "normal",
+        "poison",
+        "psychic",
+        "rock",
+        "steel"
+      ],
+      "two_times_resistant": [
+        "fire",
+        "water",
+        "grass",
+        "electric"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "ghost"
+      ]
+    },
+    "stats": {
+      "hp": 78,
+      "attack": 85,
+      "defense": 110,
+      "special_attack": 160,
+      "special_defense": 116,
+      "speed": 36,
+      "total": 585
+    }
+  },
+  {
+    "name": "falinks-mega",
+    "display_name": "Falinks Mega",
+    "species": "falinks",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/falinks-mega.png",
+    "form": "falinks-mega",
+    "id": 10303,
+    "types": [
+      "fighting"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "flying",
+        "psychic",
+        "fairy"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "fighting",
+        "fire",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "rock",
+        "bug",
+        "dark"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 65,
+      "attack": 135,
+      "defense": 135,
+      "special_attack": 70,
+      "special_defense": 65,
+      "speed": 100,
+      "total": 570
+    }
+  },
+  {
+    "name": "raichu-mega-x",
+    "display_name": "Raichu Mega X",
+    "species": "raichu",
+    "form_name": "mega-x",
+    "sprite_url": "/static/sprites/raichu-mega-x.png",
+    "form": "raichu-mega-x",
+    "id": 10304,
+    "types": [
+      "electric"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "dragon",
+        "fairy",
+        "fighting",
+        "fire",
+        "ghost",
+        "grass",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "flying",
+        "steel",
+        "electric"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 60,
+      "attack": 135,
+      "defense": 95,
+      "special_attack": 90,
+      "special_defense": 95,
+      "speed": 110,
+      "total": 585
+    }
+  },
+  {
+    "name": "raichu-mega-y",
+    "display_name": "Raichu Mega Y",
+    "species": "raichu",
+    "form_name": "mega-y",
+    "sprite_url": "/static/sprites/raichu-mega-y.png",
+    "form": "raichu-mega-y",
+    "id": 10305,
+    "types": [
+      "electric"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "dragon",
+        "fairy",
+        "fighting",
+        "fire",
+        "ghost",
+        "grass",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "flying",
+        "steel",
+        "electric"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 60,
+      "attack": 100,
+      "defense": 55,
+      "special_attack": 160,
+      "special_defense": 80,
+      "speed": 130,
+      "total": 585
+    }
+  },
+  {
+    "name": "chimecho-mega",
+    "display_name": "Chimecho Mega",
+    "species": "chimecho",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/chimecho-mega.png",
+    "form": "chimecho-mega",
+    "id": 10306,
+    "types": [
+      "psychic",
+      "steel"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ghost",
+        "dark",
+        "ground",
+        "fire"
+      ],
+      "normal_effective": [
+        "bug",
+        "electric",
+        "fighting",
+        "water"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "flying",
+        "rock",
+        "steel",
+        "grass",
+        "ice",
+        "dragon",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "psychic"
+      ],
+      "immune": [
+        "poison"
+      ]
+    },
+    "stats": {
+      "hp": 75,
+      "attack": 50,
+      "defense": 110,
+      "special_attack": 135,
+      "special_defense": 120,
+      "speed": 65,
+      "total": 555
+    }
+  },
+  {
+    "name": "absol-mega-z",
+    "display_name": "Absol Mega Z",
+    "species": "absol",
+    "form_name": "mega-z",
+    "sprite_url": "/static/sprites/absol-mega-z.png",
+    "form": "absol-mega-z",
+    "id": 10307,
+    "types": [
+      "dark",
+      "ghost"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "dragon",
+        "electric",
+        "fire",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "poison"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "fighting",
+        "psychic",
+        "normal"
+      ]
+    },
+    "stats": {
+      "hp": 65,
+      "attack": 154,
+      "defense": 60,
+      "special_attack": 75,
+      "special_defense": 60,
+      "speed": 151,
+      "total": 565
+    }
+  },
+  {
+    "name": "staraptor-mega",
+    "display_name": "Staraptor Mega",
+    "species": "staraptor",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/staraptor-mega.png",
+    "form": "staraptor-mega",
+    "id": 10308,
+    "types": [
+      "fighting",
+      "flying"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "flying",
+        "psychic",
+        "fairy",
+        "electric",
+        "ice"
+      ],
+      "normal_effective": [
+        "dragon",
+        "fire",
+        "ghost",
+        "normal",
+        "poison",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "dark",
+        "fighting",
+        "grass"
+      ],
+      "four_times_resistant": [
+        "bug"
+      ],
+      "immune": [
+        "ground"
+      ]
+    },
+    "stats": {
+      "hp": 85,
+      "attack": 140,
+      "defense": 100,
+      "special_attack": 60,
+      "special_defense": 90,
+      "speed": 110,
+      "total": 585
+    }
+  },
+  {
+    "name": "garchomp-mega-z",
+    "display_name": "Garchomp Mega Z",
+    "species": "garchomp",
+    "form_name": "mega-z",
+    "sprite_url": "/static/sprites/garchomp-mega-z.png",
+    "form": "garchomp-mega-z",
+    "id": 10309,
+    "types": [
+      "dragon"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ice",
+        "dragon",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "fighting",
+        "flying",
+        "ghost",
+        "ground",
+        "normal",
+        "poison",
+        "psychic",
+        "rock",
+        "steel"
+      ],
+      "two_times_resistant": [
+        "fire",
+        "water",
+        "grass",
+        "electric"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 108,
+      "attack": 130,
+      "defense": 85,
+      "special_attack": 141,
+      "special_defense": 85,
+      "speed": 151,
+      "total": 700
+    }
+  },
+  {
+    "name": "lucario-mega-z",
+    "display_name": "Lucario Mega Z",
+    "species": "lucario",
+    "form_name": "mega-z",
+    "sprite_url": "/static/sprites/lucario-mega-z.png",
+    "form": "lucario-mega-z",
+    "id": 10310,
+    "types": [
+      "fighting",
+      "steel"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "fighting",
+        "ground",
+        "fire"
+      ],
+      "normal_effective": [
+        "electric",
+        "fairy",
+        "flying",
+        "ghost",
+        "psychic",
+        "water"
+      ],
+      "two_times_resistant": [
+        "dark",
+        "normal",
+        "steel",
+        "grass",
+        "ice",
+        "dragon"
+      ],
+      "four_times_resistant": [
+        "rock",
+        "bug"
+      ],
+      "immune": [
+        "poison"
+      ]
+    },
+    "stats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 70,
+      "special_attack": 164,
+      "special_defense": 70,
+      "speed": 151,
+      "total": 625
+    }
+  },
+  {
+    "name": "heatran-mega",
+    "display_name": "Heatran Mega",
+    "species": "heatran",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/heatran-mega.png",
+    "form": "heatran-mega",
+    "id": 10311,
+    "types": [
+      "fire",
+      "steel"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "ground"
+      ],
+      "super_effective": [
+        "water",
+        "fighting"
+      ],
+      "normal_effective": [
+        "dark",
+        "electric",
+        "fire",
+        "ghost",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "flying",
+        "psychic",
+        "dragon"
+      ],
+      "four_times_resistant": [
+        "bug",
+        "steel",
+        "grass",
+        "ice",
+        "fairy"
+      ],
+      "immune": [
+        "poison"
+      ]
+    },
+    "stats": {
+      "hp": 91,
+      "attack": 120,
+      "defense": 106,
+      "special_attack": 175,
+      "special_defense": 141,
+      "speed": 67,
+      "total": 700
+    }
+  },
+  {
+    "name": "darkrai-mega",
+    "display_name": "Darkrai Mega",
+    "species": "darkrai",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/darkrai-mega.png",
+    "form": "darkrai-mega",
+    "id": 10312,
+    "types": [
+      "dark"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "fighting",
+        "bug",
+        "fairy"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "fire",
+        "flying",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "ghost",
+        "dark"
+      ],
+      "four_times_resistant": [],
+      "immune": [
+        "psychic"
+      ]
+    },
+    "stats": {
+      "hp": 70,
+      "attack": 120,
+      "defense": 130,
+      "special_attack": 165,
+      "special_defense": 130,
+      "speed": 85,
+      "total": 700
+    }
+  },
+  {
+    "name": "golurk-mega",
+    "display_name": "Golurk Mega",
+    "species": "golurk",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/golurk-mega.png",
+    "form": "golurk-mega",
+    "id": 10313,
+    "types": [
+      "ground",
+      "ghost"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "water",
+        "grass",
+        "ice",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "fairy",
+        "fire",
+        "flying",
+        "ground",
+        "psychic",
+        "steel"
+      ],
+      "two_times_resistant": [
+        "rock",
+        "bug"
+      ],
+      "four_times_resistant": [
+        "poison"
+      ],
+      "immune": [
+        "electric",
+        "normal",
+        "fighting"
+      ]
+    },
+    "stats": {
+      "hp": 89,
+      "attack": 159,
+      "defense": 105,
+      "special_attack": 70,
+      "special_defense": 105,
+      "speed": 55,
+      "total": 583
+    }
+  },
+  {
+    "name": "meowstic-male-mega",
+    "display_name": "Meowstic Male Mega",
+    "species": "meowstic",
+    "form_name": "male-mega",
+    "sprite_url": "/static/sprites/meowstic-male-mega.png",
+    "form": "meowstic-male-mega",
+    "id": 10314,
+    "types": [
+      "psychic"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "bug",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "fairy",
+        "fire",
+        "flying",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "fighting",
+        "psychic"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 74,
+      "attack": 48,
+      "defense": 76,
+      "special_attack": 143,
+      "special_defense": 101,
+      "speed": 124,
+      "total": 566
+    }
+  },
+  {
+    "name": "crabominable-mega",
+    "display_name": "Crabominable Mega",
+    "species": "crabominable",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/crabominable-mega.png",
+    "form": "crabominable-mega",
+    "id": 10315,
+    "types": [
+      "fighting",
+      "ice"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "flying",
+        "psychic",
+        "fairy",
+        "fighting",
+        "steel",
+        "fire"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "ghost",
+        "grass",
+        "ground",
+        "normal",
+        "poison",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "bug",
+        "dark",
+        "ice"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 97,
+      "attack": 157,
+      "defense": 122,
+      "special_attack": 62,
+      "special_defense": 107,
+      "speed": 33,
+      "total": 578
+    }
+  },
+  {
+    "name": "golisopod-mega",
+    "display_name": "Golisopod Mega",
+    "species": "golisopod",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/golisopod-mega.png",
+    "form": "golisopod-mega",
+    "id": 10316,
+    "types": [
+      "bug",
+      "steel"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "fire"
+      ],
+      "super_effective": [],
+      "normal_effective": [
+        "dark",
+        "electric",
+        "fighting",
+        "flying",
+        "ghost",
+        "ground",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "bug",
+        "steel",
+        "psychic",
+        "ice",
+        "dragon",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "grass"
+      ],
+      "immune": [
+        "poison"
+      ]
+    },
+    "stats": {
+      "hp": 75,
+      "attack": 150,
+      "defense": 175,
+      "special_attack": 70,
+      "special_defense": 120,
+      "speed": 40,
+      "total": 630
+    }
+  },
+  {
+    "name": "magearna-mega",
+    "display_name": "Magearna Mega",
+    "species": "magearna",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/magearna-mega.png",
+    "form": "magearna-mega",
+    "id": 10317,
+    "types": [
+      "steel",
+      "fairy"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground",
+        "fire"
+      ],
+      "normal_effective": [
+        "electric",
+        "fighting",
+        "ghost",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "flying",
+        "rock",
+        "grass",
+        "psychic",
+        "ice",
+        "fairy",
+        "dark"
+      ],
+      "four_times_resistant": [
+        "bug"
+      ],
+      "immune": [
+        "dragon",
+        "poison"
+      ]
+    },
+    "stats": {
+      "hp": 80,
+      "attack": 125,
+      "defense": 115,
+      "special_attack": 170,
+      "special_defense": 115,
+      "speed": 95,
+      "total": 700
+    }
+  },
+  {
+    "name": "magearna-original-mega",
+    "display_name": "Magearna Original Mega",
+    "species": "magearna",
+    "form_name": "original-mega",
+    "sprite_url": "/static/sprites/magearna-original-mega.png",
+    "form": "magearna-original-mega",
+    "id": 10318,
+    "types": [
+      "steel",
+      "fairy"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground",
+        "fire"
+      ],
+      "normal_effective": [
+        "electric",
+        "fighting",
+        "ghost",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "flying",
+        "rock",
+        "grass",
+        "psychic",
+        "ice",
+        "fairy",
+        "dark"
+      ],
+      "four_times_resistant": [
+        "bug"
+      ],
+      "immune": [
+        "dragon",
+        "poison"
+      ]
+    },
+    "stats": {
+      "hp": 80,
+      "attack": 125,
+      "defense": 115,
+      "special_attack": 170,
+      "special_defense": 115,
+      "speed": 95,
+      "total": 700
+    }
+  },
+  {
+    "name": "zeraora-mega",
+    "display_name": "Zeraora Mega",
+    "species": "zeraora",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/zeraora-mega.png",
+    "form": "zeraora-mega",
+    "id": 10319,
+    "types": [
+      "electric"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "ground"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "dragon",
+        "fairy",
+        "fighting",
+        "fire",
+        "ghost",
+        "grass",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock",
+        "water"
+      ],
+      "two_times_resistant": [
+        "flying",
+        "steel",
+        "electric"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 88,
+      "attack": 157,
+      "defense": 75,
+      "special_attack": 147,
+      "special_defense": 80,
+      "speed": 153,
+      "total": 700
+    }
+  },
+  {
+    "name": "scovillain-mega",
+    "display_name": "Scovillain Mega",
+    "species": "scovillain",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/scovillain-mega.png",
+    "form": "scovillain-mega",
+    "id": 10320,
+    "types": [
+      "grass",
+      "fire"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "flying",
+        "poison",
+        "rock"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "dragon",
+        "fighting",
+        "fire",
+        "ghost",
+        "ground",
+        "ice",
+        "normal",
+        "psychic",
+        "water"
+      ],
+      "two_times_resistant": [
+        "electric",
+        "steel",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "grass"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 65,
+      "attack": 138,
+      "defense": 85,
+      "special_attack": 138,
+      "special_defense": 85,
+      "speed": 75,
+      "total": 586
+    }
+  },
+  {
+    "name": "glimmora-mega",
+    "display_name": "Glimmora Mega",
+    "species": "glimmora",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/glimmora-mega.png",
+    "form": "glimmora-mega",
+    "id": 10321,
+    "types": [
+      "rock",
+      "poison"
+    ],
+    "effectiveness": {
+      "four_times_effective": [
+        "ground"
+      ],
+      "super_effective": [
+        "steel",
+        "water",
+        "psychic"
+      ],
+      "normal_effective": [
+        "dark",
+        "dragon",
+        "electric",
+        "fighting",
+        "ghost",
+        "grass",
+        "ice",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "normal",
+        "flying",
+        "fire",
+        "bug",
+        "fairy"
+      ],
+      "four_times_resistant": [
+        "poison"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 83,
+      "attack": 90,
+      "defense": 105,
+      "special_attack": 150,
+      "special_defense": 96,
+      "speed": 101,
+      "total": 625
+    }
+  },
+  {
+    "name": "tatsugiri-curly-mega",
+    "display_name": "Tatsugiri Curly Mega",
+    "species": "tatsugiri",
+    "form_name": "curly-mega",
+    "sprite_url": "/static/sprites/tatsugiri-curly-mega.png",
+    "form": "tatsugiri-curly-mega",
+    "id": 10322,
+    "types": [
+      "dragon",
+      "water"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "dragon",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "electric",
+        "fighting",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel"
+      ],
+      "four_times_resistant": [
+        "fire",
+        "water"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 90,
+      "special_attack": 135,
+      "special_defense": 125,
+      "speed": 92,
+      "total": 575
+    }
+  },
+  {
+    "name": "tatsugiri-droopy-mega",
+    "display_name": "Tatsugiri Droopy Mega",
+    "species": "tatsugiri",
+    "form_name": "droopy-mega",
+    "sprite_url": "/static/sprites/tatsugiri-droopy-mega.png",
+    "form": "tatsugiri-droopy-mega",
+    "id": 10323,
+    "types": [
+      "dragon",
+      "water"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "dragon",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "electric",
+        "fighting",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel"
+      ],
+      "four_times_resistant": [
+        "fire",
+        "water"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 90,
+      "special_attack": 135,
+      "special_defense": 125,
+      "speed": 92,
+      "total": 575
+    }
+  },
+  {
+    "name": "tatsugiri-stretchy-mega",
+    "display_name": "Tatsugiri Stretchy Mega",
+    "species": "tatsugiri",
+    "form_name": "stretchy-mega",
+    "sprite_url": "/static/sprites/tatsugiri-stretchy-mega.png",
+    "form": "tatsugiri-stretchy-mega",
+    "id": 10324,
+    "types": [
+      "dragon",
+      "water"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "dragon",
+        "fairy"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "electric",
+        "fighting",
+        "flying",
+        "ghost",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "psychic",
+        "rock"
+      ],
+      "two_times_resistant": [
+        "steel"
+      ],
+      "four_times_resistant": [
+        "fire",
+        "water"
+      ],
+      "immune": []
+    },
+    "stats": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 90,
+      "special_attack": 135,
+      "special_defense": 125,
+      "speed": 92,
+      "total": 575
+    }
+  },
+  {
+    "name": "baxcalibur-mega",
+    "display_name": "Baxcalibur Mega",
+    "species": "baxcalibur",
+    "form_name": "mega",
+    "sprite_url": "/static/sprites/baxcalibur-mega.png",
+    "form": "baxcalibur-mega",
+    "id": 10325,
+    "types": [
+      "dragon",
+      "ice"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "dragon",
+        "fairy",
+        "fighting",
+        "rock",
+        "steel"
+      ],
+      "normal_effective": [
+        "bug",
+        "dark",
+        "fire",
+        "flying",
+        "ghost",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "psychic"
+      ],
+      "two_times_resistant": [
+        "water",
+        "grass",
+        "electric"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 115,
+      "attack": 175,
+      "defense": 117,
+      "special_attack": 105,
+      "special_defense": 101,
+      "speed": 87,
+      "total": 700
+    }
+  },
+  {
+    "name": "meowstic-female-mega",
+    "display_name": "Meowstic Female Mega",
+    "species": "meowstic",
+    "form_name": "female-mega",
+    "sprite_url": "/static/sprites/meowstic-female-mega.png",
+    "form": "meowstic-female-mega",
+    "id": 10326,
+    "types": [
+      "psychic"
+    ],
+    "effectiveness": {
+      "four_times_effective": [],
+      "super_effective": [
+        "bug",
+        "ghost",
+        "dark"
+      ],
+      "normal_effective": [
+        "dragon",
+        "electric",
+        "fairy",
+        "fire",
+        "flying",
+        "grass",
+        "ground",
+        "ice",
+        "normal",
+        "poison",
+        "rock",
+        "steel",
+        "water"
+      ],
+      "two_times_resistant": [
+        "fighting",
+        "psychic"
+      ],
+      "four_times_resistant": [],
+      "immune": []
+    },
+    "stats": {
+      "hp": 74,
+      "attack": 48,
+      "defense": 76,
+      "special_attack": 143,
+      "special_defense": 101,
+      "speed": 124,
+      "total": 566
+    }
   }
 ]
