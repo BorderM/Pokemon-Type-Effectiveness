@@ -10,10 +10,10 @@
   <style>.form-selector { margin: .8rem auto; max-width: 100%; text-align: left; color: #e2e8f0; } .form-selector label { display: block; font-weight: bold; } .form-selector select { display: block; width: 100%; margin-top: .3rem; min-height: 44px; } .form-selector small { display: block; margin-top: .4rem; line-height: 1.5; overflow-wrap: anywhere; }</style>
   <title>Pokémon Profile</title>
   <style>
-    :root { --page-bg: #111827; --panel: #1f2937; --panel-2: #263244; --line: rgba(148,163,184,.24); --profile-sticky-top: 178px; --profile-header-height: 168px; }
+    :root { --page-bg: #111827; --header-bg: #172033; --panel: #1f2937; --panel-2: #263244; --line: rgba(148,163,184,.24); --profile-sticky-top: 178px; --profile-header-height: 168px; }
     html, body { min-height: 100%; background: var(--page-bg) !important; color: white; scroll-padding-top: var(--profile-sticky-top); }
-    body { margin: 0; font-family: Arial, sans-serif; }
-    .fixed-header { position: sticky; top: 0; z-index: 1000; background: var(--page-bg); padding: 14px 16px 16px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
+    body { min-height: 100vh; margin: 0; font-family: Arial, sans-serif; }
+    .fixed-header { position: sticky; top: 0; z-index: 1000; background: var(--header-bg); padding: 14px 16px 16px; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
     .watermark-fixed { position: absolute; top: 10px; left: 10px; font-size: .75rem; color: #a0aec0; }
     .header-inner { width: min(960px, calc(100vw - 32px)); margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: .6rem; }
     .header-actions { display: flex; gap: .55rem; justify-content: center; flex-wrap: wrap; }
