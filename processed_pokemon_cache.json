@@ -17941,7 +17941,7 @@
   },
   {
     "name": "castform",
-    "display_name": "Castform",
+    "display_name": "Castform Normal",
     "species": "castform",
     "form_name": "",
     "sprite_url": "/static/sprites/castform.png",
@@ -30282,7 +30282,7 @@
   },
   {
     "name": "frillish",
-    "display_name": "Frillish",
+    "display_name": "Frillish Male",
     "species": "frillish",
     "form_name": "",
     "sprite_url": "/static/sprites/frillish.png",
@@ -30334,7 +30334,7 @@
   },
   {
     "name": "jellicent",
-    "display_name": "Jellicent",
+    "display_name": "Jellicent Male",
     "species": "jellicent",
     "form_name": "",
     "sprite_url": "/static/sprites/jellicent.png",
@@ -34194,7 +34194,7 @@
   },
   {
     "name": "pyroar",
-    "display_name": "Pyroar",
+    "display_name": "Pyroar Male",
     "species": "pyroar",
     "form_name": "",
     "sprite_url": "/static/sprites/pyroar.png",
@@ -34297,7 +34297,7 @@
   },
   {
     "name": "floette",
-    "display_name": "Floette",
+    "display_name": "Floette Red Flower",
     "species": "floette",
     "form_name": "",
     "sprite_url": "/static/sprites/floette.png",
@@ -34703,7 +34703,7 @@
   },
   {
     "name": "meowstic",
-    "display_name": "Meowstic",
+    "display_name": "Meowstic Male",
     "species": "meowstic",
     "form_name": "male",
     "sprite_url": "/static/sprites/meowstic-male.png",
@@ -36878,7 +36878,7 @@
   },
   {
     "name": "hoopa",
-    "display_name": "Hoopa",
+    "display_name": "Hoopa Confined",
     "species": "hoopa",
     "form_name": "",
     "sprite_url": "/static/sprites/hoopa.png",
@@ -44534,7 +44534,7 @@
   },
   {
     "name": "alcremie",
-    "display_name": "Alcremie",
+    "display_name": "Alcremie Vanilla Cream Strawberry Sweet",
     "species": "alcremie",
     "form_name": "",
     "sprite_url": "/static/sprites/alcremie.png",
@@ -45511,7 +45511,7 @@
   },
   {
     "name": "zacian",
-    "display_name": "Zacian",
+    "display_name": "Zacian Hero of Many Battles",
     "species": "zacian",
     "form_name": "",
     "sprite_url": "/static/sprites/zacian.png",
@@ -45562,7 +45562,7 @@
   },
   {
     "name": "zamazenta",
-    "display_name": "Zamazenta",
+    "display_name": "Zamazenta Hero of Many Battles",
     "species": "zamazenta",
     "form_name": "",
     "sprite_url": "/static/sprites/zamazenta.png",
@@ -51217,7 +51217,7 @@
   },
   {
     "name": "gimmighoul",
-    "display_name": "Gimmighoul",
+    "display_name": "Gimmighoul Chest Form",
     "species": "gimmighoul",
     "form_name": "",
     "sprite_url": "/static/sprites/gimmighoul.png",
@@ -51637,7 +51637,7 @@
   },
   {
     "name": "koraidon",
-    "display_name": "Koraidon",
+    "display_name": "Koraidon Apex Build",
     "species": "koraidon",
     "form_name": "",
     "sprite_url": "/static/sprites/koraidon.png",
@@ -51689,7 +51689,7 @@
   },
   {
     "name": "miraidon",
-    "display_name": "Miraidon",
+    "display_name": "Miraidon Ultimate Mode",
     "species": "miraidon",
     "form_name": "",
     "sprite_url": "/static/sprites/miraidon.png",
@@ -52160,7 +52160,7 @@
   },
   {
     "name": "ogerpon",
-    "display_name": "Ogerpon",
+    "display_name": "Ogerpon Teal Mask",
     "species": "ogerpon",
     "form_name": "",
     "sprite_url": "/static/sprites/ogerpon.png",
@@ -52524,7 +52524,7 @@
   },
   {
     "name": "terapagos",
-    "display_name": "Terapagos",
+    "display_name": "Terapagos Normal Form",
     "species": "terapagos",
     "form_name": "",
     "sprite_url": "/static/sprites/terapagos.png",

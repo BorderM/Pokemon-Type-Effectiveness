@@ -75,6 +75,21 @@ def test_invalid_master_keeps_existing_files(monkeypatch, tmp_path, bad_response
     assert {p: p.read_bytes() for p in tmp_path.rglob('*.json')} == before
 
 
+def test_refresh_preserves_named_base_form_label(monkeypatch, tmp_path):
+    configure(monkeypatch, tmp_path)
+    form = {'name': 'ogerpon', 'species': 'ogerpon',
+            'display_name': 'Ogerpon', 'form_name': '',
+            'types': ['grass'], 'stats': {'total': 550}}
+    (tmp_path / 'pokemon_cache.json').write_text(json.dumps({
+        'count': 1, 'results': [{'name': 'ogerpon', 'url': 'https://test/ogerpon'}]}))
+    for path in (tmp_path / 'processed_pokemon_cache.json', tmp_path / 'static/processed_pokemon_cache.json'):
+        path.write_text(json.dumps([form]))
+    asyncio.run(cache_gen.refresh(FakeSession({})))
+    for path in (tmp_path / 'processed_pokemon_cache.json', tmp_path / 'static/processed_pokemon_cache.json'):
+        assert json.loads(path.read_text())[0]['display_name'] == 'Ogerpon Teal Mask'
+    assert json.loads((tmp_path / 'data/form_reference.json').read_text())['ogerpon']['raw_display'] == 'Ogerpon Teal Mask'
+
+
 def test_combined_type_multiplier_one_is_normal():
     first = {'damage_relations': {'double_damage_from': [{'name': 'fire'}],
                                   'half_damage_from': [], 'no_damage_from': []}}
