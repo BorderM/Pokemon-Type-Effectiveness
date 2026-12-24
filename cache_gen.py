@@ -15,7 +15,7 @@ import tempfile
 import aiohttp
 from aiohttp import ClientTimeout
 
-from data.generate_form_reference import build_references
+from data.generate_form_reference import FORM_NAME_OVERRIDES, build_references
 
 SCRIPT_DIR = os.path.dirname(__file__)
 MASTER_CACHE_IN = os.path.join(SCRIPT_DIR, 'pokemon_cache.json')
@@ -150,7 +150,12 @@ async def refresh(session, refresh_master=False):
                     'sprite_url': f'/static/sprites/{name}.png', 'form': pokemon['name'],
                     'id': pokemon['id'], 'types': types, 'effectiveness': effectiveness,
                     'stats': stats})
-    combined = existing + new
+    combined = [
+        {**entry, 'display_name': FORM_NAME_OVERRIDES[entry['name']]}
+        if entry['name'] in FORM_NAME_OVERRIDES and entry['name'] == entry.get('species')
+        else entry
+        for entry in existing + new
+    ]
     if not set(p['name'] for p in results).issubset({p['name'] for p in combined}):
         raise ValueError('Processed cache is missing master forms')
     reference, type_map, stats_map = build_references(combined)

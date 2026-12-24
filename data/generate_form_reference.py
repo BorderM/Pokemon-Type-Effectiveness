@@ -54,6 +54,25 @@ SPECIES_NAME_OVERRIDES = {
 }
 
 FORM_NAME_OVERRIDES = {
+    # The English names of the default Pokémon-form records in PokeAPI's
+    # pokemon_forms.csv + pokemon_form_names.csv identify these base-key forms.
+    # They are not inferred from sibling slugs: most base Pokémon have no
+    # separate form qualifier and must retain the ordinary species label.
+    "ogerpon": "Ogerpon Teal Mask",
+    "terapagos": "Terapagos Normal Form",
+    "gimmighoul": "Gimmighoul Chest Form",
+    "zacian": "Zacian Hero of Many Battles",
+    "zamazenta": "Zamazenta Hero of Many Battles",
+    "hoopa": "Hoopa Confined",
+    "castform": "Castform Normal",
+    "frillish": "Frillish Male",
+    "jellicent": "Jellicent Male",
+    "pyroar": "Pyroar Male",
+    "meowstic": "Meowstic Male",
+    "floette": "Floette Red Flower",
+    "alcremie": "Alcremie Vanilla Cream Strawberry Sweet",
+    "koraidon": "Koraidon Apex Build",
+    "miraidon": "Miraidon Ultimate Mode",
     "pumpkaboo-average": "Pumpkaboo Average Size / Medium Variety",
     "pumpkaboo-small": "Pumpkaboo Small Size / Small Variety",
     "pumpkaboo-large": "Pumpkaboo Large Size / Large Variety",
@@ -183,7 +202,7 @@ def build_references(processed: list[dict]) -> tuple[dict, dict, dict]:
             "name": key,
             "species": species,
             "species_display": species_name,
-            "raw_display": entry.get("display_name") or clean_form_display(entry),
+            "raw_display": FORM_NAME_OVERRIDES.get(key) or entry.get("display_name") or clean_form_display(entry),
             "form_display": clean_form_display(entry),
             "form_name": entry.get("form_name") or "",
             "searchable": not hidden,
